@@ -1,5 +1,5 @@
 "use client";
-import { useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { useTranslation } from "@/context/LanguageContext";
 import { BRANDS } from "../brands";
@@ -10,6 +10,50 @@ const R = "/redesign";
 // Order used on the store page (Figma: Collection — All products)
 export const STORE_ORDER = ["heat", "freeze", "relief", "hada", "rohto"];
 const PILL_LABEL = { heat: "Deep Heat", freeze: "Deep Freeze", relief: "Deep Relief", hada: "Hada Labo", rohto: "Rohto" };
+
+// Each brand's cover video from the current site (same files on the CDN).
+const V = "https://cdn.mentholatumarabia.com/videos";
+const BRAND_VIDEO = { heat: `${V}/deep_heat_web.mp4`, freeze: `${V}/deep_web.mp4`, relief: `${V}/deep_rel_web.mp4`, hada: `${V}/heda__web.mp4`, rohto: `${V}/rohto_web.mp4` };
+
+/** Brand photo first, then the brand video fades in over it once it plays.
+ *  Muted + inline so phones autoplay it; paused when off screen; with
+ *  "reduce motion" or data saver on, the photo stays. */
+function CoverVideo({ src, photo }) {
+  const ref = useRef(null);
+  const [on, setOn] = useState(false);
+  const [use, setUse] = useState(false);
+  useEffect(() => {
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const save = navigator.connection?.saveData;
+    setUse(!reduce && !save);
+  }, []);
+  useEffect(() => {
+    const v = ref.current;
+    if (!use || !v) return undefined;
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }, { threshold: 0.15 });
+    io.observe(v);
+    return () => io.disconnect();
+  }, [use]);
+  return (
+    <>
+      <img src={photo} alt="" className="rd-kenburns absolute inset-0 size-full object-cover" />
+      {use && (
+        <video
+          ref={ref}
+          src={src}
+          muted
+          loop
+          playsInline
+          autoPlay
+          preload="metadata"
+          aria-hidden="true"
+          onPlaying={() => setOn(true)}
+          className={`absolute inset-0 size-full object-cover transition-opacity duration-700 ${on ? "opacity-100" : "opacity-0"}`}
+        />
+      )}
+    </>
+  );
+}
 
 const countLabel = (t, n) => (n === 1 ? t("rd.collection.countOne") : fmt(t("rd.collection.count"), { n }));
 
@@ -34,11 +78,15 @@ function Hero({ brandKey, total, category }) {
         </Reveal>
       </div>
       <div className="relative order-1 aspect-[560/330] overflow-hidden rounded-[18px] lg:order-2 lg:rounded-[24px]">
-        <img
-          src={category?.image || (b ? b.photo : `${R}/coll/hero-all.webp`)}
-          alt=""
-          className="rd-kenburns absolute inset-0 size-full object-cover"
-        />
+        {b && !category && BRAND_VIDEO[brandKey] ? (
+          <CoverVideo src={BRAND_VIDEO[brandKey]} photo={b.photo} />
+        ) : (
+          <img
+            src={category?.image || (b ? b.photo : `${R}/coll/hero-all.webp`)}
+            alt=""
+            className="rd-kenburns absolute inset-0 size-full object-cover"
+          />
+        )}
       </div>
     </section>
   );
