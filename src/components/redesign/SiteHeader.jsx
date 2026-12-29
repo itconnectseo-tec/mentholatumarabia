@@ -169,12 +169,12 @@ export default function SiteHeader() {
       </AnimatePresence>
 
       <header className="fixed inset-x-0 top-0 z-50 h-16 border-b border-rd-line bg-white lg:h-[72px]">
-        <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between px-5 lg:px-20">
+        <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between gap-4 px-5 lg:px-8 xl:px-20">
           <Link href={`/${lang}/`} prefetch={false} className="shrink-0" aria-label="Mentholatum Arabia">
-            <img src={LOGO} alt="Mentholatum Arabia" className="h-9 w-auto lg:h-11" width={229} height={44} />
+            <img src={LOGO} alt="Mentholatum Arabia" className="h-9 w-auto lg:h-9 xl:h-11" width={229} height={44} />
           </Link>
 
-          <nav aria-label="Main" className="hidden items-center gap-9 lg:flex">
+          <nav aria-label="Main" className="hidden items-center gap-5 lg:flex xl:gap-9">
             {links.map((l) => {
               const active = l.match(pathname);
               return (
@@ -182,7 +182,7 @@ export default function SiteHeader() {
                   key={l.key}
                   href={l.href}
                   prefetch={false}
-                  className={`group relative flex flex-col items-center gap-1 text-[14px] ${
+                  className={`group relative flex flex-col items-center gap-1 whitespace-nowrap text-[14px] ${
                     active ? "font-medium text-rd-blue" : "text-rd-ink hover:text-rd-blue"
                   }`}
                 >

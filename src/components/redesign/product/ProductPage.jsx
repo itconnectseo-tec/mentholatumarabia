@@ -429,7 +429,7 @@ export default function ProductPage({ data }) {
   const [writing, setWriting] = useState(false);
   const product = useMemo(() => data?.product || {}, [data]);
   const faqs = data?.faqs || [];
-  const related = (data?.relatedProducts || []).filter((p) => p.slug !== product.slug);
+  const related = (data?.relatedProducts || []).filter((p) => p.slug !== product.slug && String(p.id) !== String(product.id));
   const brand = BRAND_BY_ID[String(product.brand_id || product.brand?.id)];
   const brandName = brand ? (brand.key === "hada" ? "Hada Labo Tokyo" : t(`rd.brands.${brand.key}.name`)) : product.brand?.name || "";
 

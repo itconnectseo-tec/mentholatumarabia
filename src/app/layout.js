@@ -73,7 +73,9 @@ export default function RootLayout({ children }) {
         {/* Google Tag Manager */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            // Tracking loads only on the real domain, so preview copies
+            // (e.g. *.vercel.app) don't add test visits to the client's data.
+            __html: `if(/(^|\.)mentholatumarabia\.com$/.test(location.hostname))(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
@@ -110,13 +112,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           />
         </noscript>
         {/* End Google Tag Manager (noscript) */}
-        <Script async src="https://www.googletagmanager.com/gtag/js?id=G-HZPGBQZH56" strategy="afterInteractive" />
         <Script id="gtag-init" strategy="afterInteractive">
           {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-HZPGBQZH56');
+            if (/(^|\.)mentholatumarabia\.com$/.test(location.hostname)) {
+              var g = document.createElement('script');
+              g.async = true;
+              g.src = 'https://www.googletagmanager.com/gtag/js?id=G-HZPGBQZH56';
+              document.head.appendChild(g);
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-HZPGBQZH56');
+            }
           `}
         </Script>
         <SeoTags />
