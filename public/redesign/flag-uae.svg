@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Flag / UAE">
+<g clip-path="url(#clip0_0_2587)">
+<path id="Vector" d="M18 0H0V18H18V0Z" fill="white"/>
+<path id="Vector_2" d="M18 0H0V6H18V0Z" fill="#00843D"/>
+<path id="Vector_3" d="M18 12H0V18H18V12Z" fill="black"/>
+<path id="Vector_4" d="M5.625 0H0V18H5.625V0Z" fill="#C8102E"/>
+</g>
+<rect x="0.5" y="0.5" width="17" height="17" rx="8.5" stroke="black" stroke-opacity="0.08"/>
+</g>
+<defs>
+<clipPath id="clip0_0_2587">
+<rect width="18" height="18" rx="9" fill="white"/>
+</clipPath>
+</defs>
+</svg>

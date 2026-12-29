@@ -1,0 +1,15 @@
+<meta name="google-site-verification" content="Mm0FJIzYE2hfD3OE40MX0806nY43LqGsgXEZvw7LLck" />
+
+
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HZPGBQZH56"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HZPGBQZH56');
+</script>

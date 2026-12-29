@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Flag / KSA">
+<g clip-path="url(#clip0_0_534)">
+<path id="Vector" d="M44 0H0V44H44V0Z" fill="#006C35"/>
+<path id="Vector_2" d="M10.0833 20.625C11.9167 17.875 13.2917 22.4583 15.125 19.7083C16.9583 16.9583 18.3333 21.5417 20.1667 18.7917C22 16.0417 23.375 20.625 25.2083 17.875C27.0417 15.125 28.4167 19.7083 30.25 16.9583C32.0833 14.2083 32.0833 18.6083 33 16.9583" stroke-width="1.8" stroke-linecap="round" stroke="white"/>
+<g id="Vector_3">
+<path d="M12.8333 15.125V18.7917ZM22 14.2083V18.7917ZM30.7083 15.125V18.7917Z" fill="black"/>
+<path d="M12.8333 15.125V18.7917M22 14.2083V18.7917M30.7083 15.125V18.7917" stroke-width="1.6" stroke-linecap="round" stroke="white"/>
+</g>
+<path id="Vector_4" d="M10.0833 28.05H32.5417L35.75 26.8583V30.1583L32.5417 28.9667H10.0833V28.05Z" fill="white"/>
+<path id="Vector_5" d="M31.5333 26.0333H30.0667V30.6167H31.5333V26.0333Z" fill="white"/>
+</g>
+<rect x="0.5" y="0.5" width="43" height="43" rx="21.5" stroke="black" stroke-opacity="0.08"/>
+</g>
+<defs>
+<clipPath id="clip0_0_534">
+<rect width="44" height="44" rx="22" fill="white"/>
+</clipPath>
+</defs>
+</svg>

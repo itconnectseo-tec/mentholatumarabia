@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Flag / Oman">
+<g clip-path="url(#clip0_0_2718)">
+<path id="Vector" d="M18 0H0V18H18V0Z" fill="#DB161B"/>
+<path id="Vector_2" d="M18 0H5.625V6H18V0Z" fill="white"/>
+<path id="Vector_3" d="M18 12H5.625V18H18V12Z" fill="#008000"/>
+<g id="Vector_4">
+<path d="M1.6875 1.6875L3.9375 3.9375ZM3.9375 1.6875L1.6875 3.9375Z" fill="black"/>
+<path d="M1.6875 1.6875L3.9375 3.9375M3.9375 1.6875L1.6875 3.9375" stroke-width="1.3" stroke-linecap="round" stroke="white"/>
+</g>
+<path id="Vector_5" d="M2.8125 3.2625C3.16458 3.2625 3.45 2.97708 3.45 2.625C3.45 2.27292 3.16458 1.9875 2.8125 1.9875C2.46042 1.9875 2.175 2.27292 2.175 2.625C2.175 2.97708 2.46042 3.2625 2.8125 3.2625Z" fill="white"/>
+</g>
+<rect x="0.5" y="0.5" width="17" height="17" rx="8.5" stroke="black" stroke-opacity="0.08"/>
+</g>
+<defs>
+<clipPath id="clip0_0_2718">
+<rect width="18" height="18" rx="9" fill="white"/>
+</clipPath>
+</defs>
+</svg>

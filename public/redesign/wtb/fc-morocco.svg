@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Flag / Morocco">
+<g clip-path="url(#clip0_0_489)">
+<path id="Vector" d="M40 0H0V40H40V0Z" fill="#C1272D"/>
+<path id="Vector_2" d="M20 12.0833L25.1417 27.9083L11.675 18.1333H28.325L14.8583 27.9083L20 12.0833Z" stroke-width="2.2" stroke-linejoin="round" stroke="#006233"/>
+</g>
+<rect x="0.5" y="0.5" width="39" height="39" rx="19.5" stroke="black" stroke-opacity="0.08"/>
+</g>
+<defs>
+<clipPath id="clip0_0_489">
+<rect width="40" height="40" rx="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>

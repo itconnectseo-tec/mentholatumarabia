@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="95.7" height="95.7" viewBox="0 0 95.7 95.7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Play button (pulse)">
+<circle id="Ring1" opacity="0.8" cx="47.85" cy="47.85" r="32.25" stroke-width="1.5" stroke="white" stroke-opacity="0.7"/>
+<circle id="Ring2" opacity="0.35" cx="47.85" cy="47.85" r="47.1" stroke-width="1.5" stroke="white" stroke-opacity="0.7"/>
+<g id="Core">
+<circle cx="47.85" cy="47.85" r="33" fill="white" fill-opacity="0.14"/>
+<circle cx="47.85" cy="47.85" r="32.25" stroke-width="1.5" stroke="white" stroke-opacity="0.9"/>
+</g>
+<g id="Icon/play">
+<path id="Vector" d="M42.8503 39.1003V56.5997L56.5997 47.85L42.8503 39.1003Z" fill="white"/>
+</g>
+</g>
+</svg>

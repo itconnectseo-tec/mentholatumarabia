@@ -1,0 +1,448 @@
+@import "tailwindcss";
+@plugin "tailwindcss-primeui";
+
+:root {
+  /* Override PrimeReact lara theme which sets "Inter var" on :root — prevents
+     the 337 KiB InterVariable.woff2 from being downloaded on every page */
+  font-family: var(--font-poppins), sans-serif;
+  --font-family: var(--font-poppins), sans-serif;
+  --font-feature-settings: normal;
+  --font-variation-settings: normal;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+[dir="ltr"] {
+  font-family: var(--font-poppins), sans-serif;
+}
+
+[dir="rtl"] {
+  font-family: var(--font-tajawal), sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+[dir="rtl"] .animate-marquee {
+  animation-direction: reverse;
+}
+
+.animate-marquee-reverse {
+  animation: marquee 35s linear infinite reverse;
+}
+
+[dir="rtl"] .animate-marquee-reverse {
+  animation-direction: normal;
+}
+
+.marquee-pausable:hover .animate-marquee,
+.marquee-pausable:hover .animate-marquee-reverse {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-marquee-reverse {
+    animation: none;
+  }
+}
+
+/* Hero background: slow Ken Burns zoom-out. Transform-only so the LCP paint
+   time isn't affected — the image is visible immediately, only its scale animates. */
+@keyframes hero-bg-zoom {
+  from { transform: scale(1.08); }
+  to   { transform: scale(1); }
+}
+
+.hero-bg-zoom {
+  animation: hero-bg-zoom 8s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+  will-change: transform;
+}
+
+@keyframes hero-overlay-fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.hero-overlay-fade {
+  animation: hero-overlay-fade 1.2s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-bg-zoom,
+  .hero-overlay-fade {
+    animation: none;
+  }
+}
+
+.page-width {
+  max-width: 1400px;
+  margin: auto;
+  padding-inline: 1rem;
+}
+.layer {
+  min-width: 100%;
+}
+.blue {
+  color: blue;
+}
+
+.p-galleria-nav-button {
+  position: absolute !important;
+  top: unset !important;
+  bottom: 30px !important;
+  z-index: 30;
+}
+
+.p-galleria-next-button {
+  right: 50% !important;
+  transform: translate(calc(50% + 40px));
+  z-index: 30;
+}
+
+.p-galleria-prev-button {
+  left: 50% !important;
+  transform: translate(calc(-50% - 40px));
+  z-index: 30;
+}
+
+.p-galleria-prev-button:dir(rtl) {
+  transform: translateX(-50%) !important;
+  left: calc(50% - 40px) !important;
+  right: unset !important;
+  z-index: 30;
+}
+
+.p-galleria-next-button:dir(rtl) {
+  right: calc(50% - 40px) !important;
+  left: unset !important;
+  transform: translateX(50%) !important;
+  z-index: 30;
+}
+
+.gray-skeleton .p-skeleton {
+  background-color: #e5e7eb !important; /* Tailwind's gray-200 */
+  animation: none !important; /* Remove shimmer animation if you want solid */
+}
+
+.gray-skeleton .p-skeleton::after {
+  background: none !important; /* Remove the shimmer gradient */
+}
+
+.ql-align-center {
+  text-align: center;
+}
+.ql-align-right {
+  text-align: right;
+}
+.ql-align-left {
+  text-align: left;
+}
+p.ql-align-center img {
+  text-align: center;
+  display: block;
+  margin-inline: auto;
+}
+
+@media screen and (max-width: 768px) {
+  .slideOutContent {
+    width: 100% !important;
+  }
+  .p-drawer-right {
+    top: 0;
+    right: 0;
+    width: 80%;
+    height: 100%;
+    padding-inline: 12px;
+  }
+}
+
+/* Custom Brand Radial Gradients */
+.radial-blue {
+  background-image: radial-gradient(#2E89F6, #184A9A);
+}
+
+.radial-red {
+  background-image: radial-gradient(#E1423C, #B22C24);
+}
+
+.radial-pink {
+  background-image: radial-gradient(#FA77AB, #E7317A);
+}
+
+.radial-green {
+  background-image: radial-gradient(#178F34, #3D1A54);
+}
+
+.radial-purple {
+  background-image: radial-gradient(#493569, #30214E);
+}
+
+/* Skeleton Overrides */
+.light-gray-skeleton.p-skeleton {
+  background-color: #f0f0f0 !important;
+}
+
+.light-gray-skeleton.p-skeleton::after {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.4) 50%, rgba(255, 255, 255, 0) 100%) !important;
+}
+
+/* Premium Blog Content Rich Text Styling */
+.blog-content {
+  color: #374151; /* gray-700 */
+  font-size: 1.125rem; /* text-lg / 18px */
+  line-height: 1.8; /* leading-relaxed */
+}
+
+/* Paragraph spacing */
+.blog-content p {
+  margin-bottom: 1.5rem;
+}
+
+/* Heading styles with clear hierarchy and spacing */
+.blog-content h1,
+.blog-content h2,
+.blog-content h3,
+.blog-content h4 {
+  color: #111827; /* gray-900 */
+  font-weight: 700;
+  line-height: 1.35;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.blog-content h1 {
+  font-size: 2.25rem; /* text-4xl */
+}
+
+.blog-content h2 {
+  font-size: 1.75rem; /* text-3xl */
+  border-bottom: 1px solid #e5e7eb; /* subtle gray divider line */
+  padding-bottom: 0.5rem;
+  margin-top: 3rem;
+}
+
+.blog-content h3 {
+  font-size: 1.375rem; /* text-2xl */
+  margin-top: 2rem;
+}
+
+.blog-content h4 {
+  font-size: 1.125rem; /* text-xl */
+}
+
+/* Lists styling with proper bullet points and margins */
+.blog-content ul {
+  list-style-type: disc;
+  margin-bottom: 1.75rem;
+  padding-inline-start: 1.75rem;
+}
+
+.blog-content ol {
+  list-style-type: decimal;
+  margin-bottom: 1.75rem;
+  padding-inline-start: 1.75rem;
+}
+
+.blog-content li {
+  margin-bottom: 0.5rem;
+  padding-inline-start: 0.25rem;
+}
+
+/* Strong/bold formatting */
+.blog-content strong {
+  color: #111827;
+  font-weight: 700;
+}
+
+/* Link formatting */
+.blog-content a {
+  color: #0067B1;
+  text-decoration: underline;
+  font-weight: 600;
+  transition: color 0.15s ease-in-out;
+}
+
+.blog-content a:hover {
+  color: #00348D;
+}
+
+/* Blockquote formatting */
+.blog-content blockquote {
+  border-inline-start: 4px solid #0067B1;
+  padding-inline-start: 1.25rem;
+  font-style: italic;
+  color: #4b5563;
+  margin-top: 1.75rem;
+  margin-bottom: 1.75rem;
+  background-color: #f9fafb;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.blog-content blockquote:dir(rtl) {
+  border-radius: 0.5rem 0 0 0.5rem;
+}
+
+/* Images within blog content */
+.blog-content img {
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin: 2.5rem auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+
+
+.article-content {
+  line-height: 1.9;
+  font-size: 16px;
+  color: #222;
+}
+
+.article-content h1,
+.article-content h2,
+.article-content h3 {
+  margin-top: 24px;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+.article-content p {
+  margin-bottom: 16px;
+}
+
+.article-content ul,
+.article-content ol {
+  padding-left: 24px;
+  margin-bottom: 16px;
+}
+
+.article-content li {
+  margin-bottom: 8px;
+}
+
+.article-content img {
+  width: 50%;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.article-content strong {
+  font-weight: 600;
+}
+/* ============================================================
+   Redesign 2026 — design tokens (from Figma "Mentholatum 2")
+   ============================================================ */
+@theme {
+  --color-rd-blue: #035cab;
+  --color-rd-blue-dark: #01417a;
+  --color-rd-navy: #01203c;
+  --color-rd-ink: #11191f;
+  --color-rd-muted: #707070;
+  --color-rd-red: #e4242c;
+  --color-rd-red-dark: #c5120a;
+  --color-rd-line: #e3e8ee;
+  --color-rd-rule: #b9c0c7;
+  --color-rd-soft: #fafafa;
+  --color-rd-sky: #f1f8ff;
+  --color-rd-steel: #5394c0;
+  --color-rd-heat: #e4242c;
+  --color-rd-freeze: #035cab;
+  --color-rd-relief: #3c2378;
+  --color-rd-rohto: #1492cd;
+  --color-rd-hada: #ff476a;
+}
+
+@layer components {
+.rd-container {
+  width: 100%;
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+@media (min-width: 768px) { .rd-container { padding-inline: 40px; } }
+@media (min-width: 1320px) { .rd-container { padding-inline: 0; } }
+
+.rd-eyebrow {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-rd-blue);
+}
+.rd-h2 {
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--color-rd-ink);
+}
+@media (min-width: 1024px) { .rd-h2 { font-size: 48px; } }
+
+.rd-rail {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.rd-rail::-webkit-scrollbar { display: none; }
+.rd-rail > * { scroll-snap-align: start; }
+@media (max-width: 767px) { .rd-rail { scroll-padding-inline: 20px; } }
+
+[dir="rtl"] .rd-flip { transform: scaleX(-1); }
+
+}
+
+@keyframes rd-marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.rd-marquee { animation: rd-marquee 40s linear infinite; width: max-content; }
+[dir="rtl"] .rd-marquee { animation-name: rd-marquee-rtl; }
+@keyframes rd-marquee-rtl {
+  from { transform: translateX(0); }
+  to   { transform: translateX(50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rd-marquee { animation: none; }
+}
+@keyframes rd-fill { from { width: 0; } to { width: 100%; } }
+
+/* ---- Redesign 2026: overlays, store hero, rich text ---- */
+@keyframes rd-pop {
+  from { opacity: 0; transform: translateY(18px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+.rd-pop { animation: rd-pop 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes rd-kenburns {
+  from { transform: scale(1.12); }
+  to { transform: scale(1); }
+}
+.rd-kenburns { animation: rd-kenburns 2.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.rd-prose p { margin: 0 0 0.75em; }
+.rd-prose ul { list-style: disc; padding-inline-start: 1.25em; margin: 0 0 0.75em; }
+.rd-prose ol { list-style: decimal; padding-inline-start: 1.25em; margin: 0 0 0.75em; }
+.rd-prose a { color: var(--color-rd-blue); text-decoration: underline; }
+.rd-prose h2 { font-size: 1.6em; line-height: 1.3; font-weight: 500; color: var(--color-rd-navy); margin: 1.4em 0 0.5em; }
+.rd-prose h3 { font-size: 1.25em; line-height: 1.35; font-weight: 500; color: var(--color-rd-navy); margin: 1.2em 0 0.4em; }
+.rd-prose li { margin-bottom: 0.35em; }
+.rd-prose img { border-radius: 16px; margin: 1em 0; max-width: 100%; height: auto; }
+.rd-prose blockquote { border-inline-start: 3px solid var(--color-rd-blue); padding-inline-start: 1em; color: var(--color-rd-muted); margin: 1em 0; }
+@media (prefers-reduced-motion: reduce) {
+  .rd-pop, .rd-kenburns { animation: none; }
+}

@@ -1,0 +1,392 @@
+{
+ "en": {
+  "categories": [
+   {
+    "id": 2,
+    "name": "Muscle & Joint Care",
+    "desc": "",
+    "image": "https://api.mentholatumarabia.com/uploads/categories/1783510642_6a4e367256850.jpg"
+   },
+   {
+    "id": 1,
+    "name": "Skin Care",
+    "desc": "",
+    "image": "https://api.mentholatumarabia.com/uploads/categories/1783510384_6a4e357018ba6.jpg"
+   },
+   {
+    "id": 4,
+    "name": "Eye Care",
+    "desc": "",
+    "image": "https://api.mentholatumarabia.com/uploads/categories/1783510773_6a4e36f5bfa97.jpg"
+   },
+   {
+    "id": 3,
+    "name": "Sports Recovery",
+    "desc": "",
+    "image": "https://api.mentholatumarabia.com/uploads/categories/1783510719_6a4e36bf8bd4e.jpg"
+   }
+  ],
+  "trusted_products": [
+   {
+    "id": 59,
+    "brand_id": 23,
+    "name": "Deep Heat Rub",
+    "slug": "deep-heat-rub",
+    "thumbnail": "/redesign/wn2.webp",
+    "short": "Warming muscle rub"
+   },
+   {
+    "id": 67,
+    "brand_id": 24,
+    "name": "Deep Freeze Cold Gel",
+    "slug": "deep-freeze-cold-gel",
+    "thumbnail": "/redesign/wn1.webp",
+    "short": "Cooling gel"
+   },
+   {
+    "slug": "deep-relief-anti-inflammatory-gel",
+    "name": "Deep Relief Gel",
+    "short": "Targeted relief gel",
+    "thumbnail": "/redesign/pack-deeprelief.webp",
+    "id": 6934,
+    "brand_id": 25
+   },
+   {
+    "slug": "rohto-cool",
+    "name": "Rohto Eye Drops",
+    "short": "Refreshing eye care",
+    "thumbnail": "/redesign/bs4.webp",
+    "id": 6288,
+    "brand_id": 27
+   },
+   {
+    "id": 60,
+    "brand_id": 23,
+    "name": "Deep Heat Max Strength",
+    "slug": "deep-heat-max-strength",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/products/2025073112595-01.png"
+   },
+   {
+    "id": 61,
+    "brand_id": 23,
+    "name": "Deep Heat Muscle Massage Roll-on Lotion",
+    "slug": "deep-heat-muscle-massage-roll-on-lotion",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/products/2025073113006-01.png"
+   },
+   {
+    "id": 63,
+    "brand_id": 23,
+    "name": "Deep Heat Pain Relief Back Patch",
+    "slug": "deep-heat-pain-relief-back-patch",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/products/2025073113017-01.png"
+   },
+   {
+    "id": 64,
+    "brand_id": 23,
+    "name": "Deep Heat Pain Relief Spray",
+    "slug": "deep-heat-pain-relief-spray",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/products/2025073113029-01.png"
+   },
+   {
+    "id": 65,
+    "brand_id": 24,
+    "name": "Deep Freeze Glide-on Gel",
+    "slug": "deep-freeze-glide-on-gel",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/products/2025073114414-01.png"
+   },
+   {
+    "id": 66,
+    "brand_id": 24,
+    "name": "Deep Freeze Cold Patch",
+    "slug": "deep-freeze-cold-patch",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/products/2025073114112-01.png"
+   }
+  ],
+  "blogs": [
+   {
+    "title": "Training three times a week, recovery is part of the plan.",
+    "slug": "advanced-muscle-pain-treatment-fast-relief-by-mentholatum",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/blog/202606301128Muscle-Pain-Treatment.png",
+    "category": "Pain Relief",
+    "read_time": "5 min read"
+   },
+   {
+    "title": "Long screen days used to end with tired eyes.",
+    "slug": "joint-pain-therapy-science-backed-relief-by-mentholatum",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/blog/202606301130Joint-Pain-Therapy.png",
+    "category": "Pain Relief",
+    "read_time": "5 min read"
+   },
+   {
+    "title": "A simple routine I actually keep to.",
+    "slug": "sports-injury-treatment-safe-ways-to-heal-and-recover-fast",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/blog/202607092112Sports-Injury-Treatment.png",
+    "category": "Pain Relief",
+    "read_time": "5 min read"
+   }
+  ],
+  "reviews": [
+   {
+    "id": 11,
+    "rating": "5.0",
+    "comment": "Easy to apply and the warmth lasts through the evening.",
+    "user_name": "Jack Miller",
+    "user_job_title": "Physiotherapy",
+    "image": "/redesign/avatar.webp"
+   },
+   {
+    "id": 15,
+    "rating": "5.0",
+    "comment": "\"Rohto Dry Aid changed my daily comfort at the screen.\"",
+    "user_name": "Laila Waleed",
+    "user_job_title": "Mother of 3",
+    "image": null
+   },
+   {
+    "id": 12,
+    "rating": "5.0",
+    "comment": "\"Mentholatum has been part of my family's care routine for years.\"",
+    "user_name": "Sara Mohamed",
+    "user_job_title": "Developer",
+    "image": null
+   },
+   {
+    "id": 14,
+    "rating": "5.0",
+    "comment": "\"The pain patch worked overnight — I woke up feeling brand new.\"",
+    "user_name": "Omar Ali",
+    "user_job_title": "Fitness Coach",
+    "image": null
+   }
+  ],
+  "whats_new": [
+   {
+    "slug": "deep-freeze-cold-spray",
+    "brand_id": 24,
+    "tag": "New product",
+    "title": "Deep Freeze Cold Spray",
+    "desc": "Instant cooling, on the move.",
+    "image": "/redesign/wn1.webp"
+   },
+   {
+    "slug": "deep-heat-rub",
+    "brand_id": 23,
+    "tag": "Launch",
+    "title": "Deep Heat Rub, reformulated",
+    "desc": "A warming rub for everyday muscular stiffness.",
+    "image": "/redesign/wn2.webp"
+   },
+   {
+    "slug": "rohto-cool",
+    "brand_id": 27,
+    "tag": "Campaign",
+    "title": "Rohto eye care, now regional",
+    "desc": "Japanese eye care arriving across the Gulf.",
+    "image": "/redesign/wn3.webp"
+   },
+   {
+    "slug": "moisturizing-sheet-mask",
+    "brand_id": 26,
+    "tag": "Update",
+    "title": "Hada Labo Tokyo hydration",
+    "desc": "Simple layering for dry climates.",
+    "image": "/redesign/wn4.webp"
+   }
+  ]
+ },
+ "ar": {
+  "categories": [
+   {
+    "id": 2,
+    "name": "العناية بالعضلات والمفاصل",
+    "desc": "",
+    "image": "https://api.mentholatumarabia.com/uploads/categories/1783510642_6a4e367256850.jpg"
+   },
+   {
+    "id": 1,
+    "name": "العناية بالبشرة",
+    "desc": "",
+    "image": "https://api.mentholatumarabia.com/uploads/categories/1783510384_6a4e357018ba6.jpg"
+   },
+   {
+    "id": 4,
+    "name": "العناية بالعيون",
+    "desc": "",
+    "image": "https://api.mentholatumarabia.com/uploads/categories/1783510773_6a4e36f5bfa97.jpg"
+   },
+   {
+    "id": 3,
+    "name": "التعافي الرياضي",
+    "desc": "",
+    "image": "https://api.mentholatumarabia.com/uploads/categories/1783510719_6a4e36bf8bd4e.jpg"
+   }
+  ],
+  "trusted_products": [
+   {
+    "id": 59,
+    "brand_id": 23,
+    "name": "ديب هيت راب",
+    "slug": "deep-heat-rub",
+    "thumbnail": "/redesign/wn2.webp",
+    "short": "كريم دافئ للعضلات"
+   },
+   {
+    "id": 67,
+    "brand_id": 24,
+    "name": "جل ديب فريز البارد",
+    "slug": "deep-freeze-cold-gel",
+    "thumbnail": "/redesign/wn1.webp",
+    "short": "جل مبرّد"
+   },
+   {
+    "slug": "deep-relief-anti-inflammatory-gel",
+    "name": "جل ديب ريليف",
+    "short": "جل لراحة موجّهة",
+    "thumbnail": "/redesign/pack-deeprelief.webp",
+    "id": 6934,
+    "brand_id": 25
+   },
+   {
+    "slug": "rohto-cool",
+    "name": "قطرات روهتو للعين",
+    "short": "عناية منعشة للعين",
+    "thumbnail": "/redesign/bs4.webp",
+    "id": 6288,
+    "brand_id": 27
+   },
+   {
+    "id": 60,
+    "brand_id": 23,
+    "name": "ديب هيت ماكس سترينث",
+    "slug": "deep-heat-max-strength",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/products/2025073112595-01.png"
+   },
+   {
+    "id": 61,
+    "brand_id": 23,
+    "name": "لوشن رول أون لتدليك العضلات من ديب هيت",
+    "slug": "deep-heat-muscle-massage-roll-on-lotion",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/products/2025073113006-01.png"
+   },
+   {
+    "id": 63,
+    "brand_id": 23,
+    "name": "لصقة ديب هيت لتسكين آلام الظهر",
+    "slug": "deep-heat-pain-relief-back-patch",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/products/2025073113017-01.png"
+   },
+   {
+    "id": 64,
+    "brand_id": 23,
+    "name": "بخاخ ديب هيت لتسكين الآلام",
+    "slug": "deep-heat-pain-relief-spray",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/products/2025073113029-01.png"
+   },
+   {
+    "id": 65,
+    "brand_id": 24,
+    "name": "جل ديب فريز جلايد أون",
+    "slug": "deep-freeze-glide-on-gel",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/products/2025073114414-01.png"
+   },
+   {
+    "id": 66,
+    "brand_id": 24,
+    "name": "لصقة التبريد من ديب فريز",
+    "slug": "deep-freeze-cold-patch",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/products/2025073114112-01.png"
+   }
+  ],
+  "blogs": [
+   {
+    "title": "التمرين ثلاث مرات أسبوعيًا، والتعافي جزء من الخطة.",
+    "slug": "knaaa-trtyb-alogh-alorky-knaaa-ork-llbshr-algaf-oalhsas",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/blog/202607201747Sheet-Mask-for-Facial-Hydration.png",
+    "category": "تسكين الألم",
+    "read_time": "5 دقائق قراءة"
+   },
+   {
+    "title": "أيام الشاشة الطويلة كانت تنتهي بعيون متعبة.",
+    "slug": "afdl-krym-trtyb-llbshr-algaf-dlyl-akhtyar-almntg-almthaly",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/blog/202606301138Best-Moisturizer-for-Dry-Skin.png",
+    "category": "تسكين الألم",
+    "read_time": "5 دقائق قراءة"
+   },
+   {
+    "title": "روتين بسيط ألتزم به فعلًا.",
+    "slug": "aalag-alkdmat-oalalthabat-ltkhfyf-alalm-otsryaa-altaaafy",
+    "thumbnail": "https://api.mentholatumarabia.com/uploads/blog/202606301135Bruise-and-Inflammation-Treatment.png",
+    "category": "تسكين الألم",
+    "read_time": "5 دقائق قراءة"
+   }
+  ],
+  "reviews": [
+   {
+    "id": 11,
+    "rating": "5.0",
+    "comment": "وضعه سهل والدفء يستمر حتى المساء.",
+    "user_name": "جاك ميلر",
+    "user_job_title": "علاج طبيعي",
+    "image": "/redesign/avatar.webp"
+   },
+   {
+    "id": 15,
+    "rating": "5.0",
+    "comment": "\"Rohto Dry Aid changed my daily comfort at the screen.\"",
+    "user_name": "Laila Waleed",
+    "user_job_title": "Mother of 3",
+    "image": null
+   },
+   {
+    "id": 12,
+    "rating": "5.0",
+    "comment": "\"Mentholatum has been part of my family's care routine for years.\"",
+    "user_name": "Sara Mohamed",
+    "user_job_title": "Developer",
+    "image": null
+   },
+   {
+    "id": 14,
+    "rating": "5.0",
+    "comment": "\"The pain patch worked overnight — I woke up feeling brand new.\"",
+    "user_name": "Omar Ali",
+    "user_job_title": "Fitness Coach",
+    "image": null
+   }
+  ],
+  "whats_new": [
+   {
+    "slug": "deep-freeze-cold-spray",
+    "brand_id": 24,
+    "tag": "منتج جديد",
+    "title": "بخاخ ديب فريز البارد",
+    "desc": "تبريد فوري أثناء الحركة.",
+    "image": "/redesign/wn1.webp"
+   },
+   {
+    "slug": "deep-heat-rub",
+    "brand_id": 23,
+    "tag": "إطلاق",
+    "title": "ديب هيت راب بتركيبة جديدة",
+    "desc": "كريم دافئ لتيبّس العضلات اليومي.",
+    "image": "/redesign/wn2.webp"
+   },
+   {
+    "slug": "rohto-cool",
+    "brand_id": 27,
+    "tag": "حملة",
+    "title": "عناية روهتو بالعين، الآن في المنطقة",
+    "desc": "عناية يابانية بالعين تصل إلى الخليج.",
+    "image": "/redesign/wn3.webp"
+   },
+   {
+    "slug": "moisturizing-sheet-mask",
+    "brand_id": 26,
+    "tag": "تحديث",
+    "title": "ترطيب هادا لابو طوكيو",
+    "desc": "طبقات بسيطة للأجواء الجافة.",
+    "image": "/redesign/wn4.webp"
+   }
+  ]
+ }
+}

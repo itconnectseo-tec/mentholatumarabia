@@ -1,0 +1,1727 @@
+{
+  "categoriesPage": {
+    "breadcrumbHome": "Home",
+    "breadcrumbCurrent": "Our Category",
+    "collection": "Collection",
+    "productsSuffix": "Product",
+    "sort": "Sort",
+    "filter": "Filter",
+    "noProducts": "No products found in this category yet."
+  },
+  "nav": {
+    "home": "Home",
+    "store": "Store",
+    "discover": "Discover",
+    "brands": "Brands",
+    "checker": "Symptom Checker",
+    "shop": "Shop",
+    "contact": "Contact Us",
+    "about": "About Us",
+    "environment": "Environment",
+    "blogs": "Blogs",
+    "menu": "Menu",
+    "lang": "Language",
+    "blinkTest": "Blink Test"
+  },
+  "home": {
+    "hero": {
+      "commitment": "Our Commitment",
+      "betterWorld": "To a Better World",
+      "description": "At Mentholatum, we care about people and the planet. We use safe, effective ingredients, support healthy communities, and work to reduce waste. Every day, we aim to make life better — for you and for the world around us.",
+      "badge": "130+ Years of Experience",
+      "headlineParts": [
+        "Feel",
+        "Move",
+        "Live"
+      ],
+      "headlineItalic": "better.",
+      "subtext": "Science-backed healthcare solutions for pain relief, eye care, and healthy skin — trusted by millions, in every chapter of life.",
+      "shopBtn": "Shop Products",
+      "contactBtn": "Contact Us"
+    },
+    "trustBar": [
+      "130+ Years of Expertise",
+      "Trusted Worldwide",
+      "Clinically Proven Solutions",
+      "Fast Acting Relief",
+      "Made With Care",
+      "Recommended by Pharmacists"
+    ],
+    "stats": [
+      {
+        "value": "130+",
+        "label": "Years of Experience"
+      },
+      {
+        "value": "150M+",
+        "label": "People Served"
+      },
+      {
+        "value": "40+",
+        "label": "Countries"
+      }
+    ],
+    "shopByNeed": {
+      "eyebrow": "Shop by Need",
+      "headingBefore": "Find the",
+      "headingRed1": "Right",
+      "headingRed2": "Care",
+      "headingAfter": "for Every Need",
+      "allCategories": "All Categories"
+    },
+    "symptomFinder": {
+      "eyebrow": "Interactive Symptom Finder",
+      "headingMain": "Not sure what",
+      "headingBlue": "you need?",
+      "description": "Our guided assessment — built on the same logic as our Blink Test and Symptom Checker — points you to the right product in under a minute.",
+      "cta": "Start Assessment",
+      "step1Title": "Select your concern",
+      "step1Desc": "Pain, dry eyes, dehydrated skin — start where it hurts.",
+      "step2Title": "Answer a few questions",
+      "step2Desc": "Quick, science-led prompts. No medical jargon.",
+      "step3Title": "Get recommendations",
+      "step3Desc": "Personalised products matched to your symptoms."
+    },
+    "ourHouses": {
+      "eyebrow": "Our Houses",
+      "headingMain": "Four iconic brands ",
+      "headingBlue": "One promise",
+      "description": "From the labs in Osaka to the gyms in Manchester — every formula carries 130 years of know-how.",
+      "brands": {
+        "deepHeat": {
+          "name": "Deep Heat",
+          "subtitle": "Warm for muscle pain"
+        },
+        "deepFreeze": {
+          "name": "Deep Freeze",
+          "subtitle": "Instant cooling relief"
+        },
+        "deepRelief": {
+          "name": "Deep Relief",
+          "subtitle": "Targeted Pain Relief"
+        },
+        "rohto": {
+          "name": "Rohto",
+          "subtitle": "Advanced eye care"
+        },
+        "hadaLabo": {
+          "name": "Hada Labo Tokyo",
+          "subtitle": "Japanese hydration science"
+        }
+      }
+    },
+    "features": {
+      "symptomChecker": {
+        "title": "Symptom Checker",
+        "description": "Quickly answer a few questions to find out what's causing your symptoms and which product to use.",
+        "buttonText": "Start Testing"
+      },
+      "blinkTest": {
+        "title": "Blink Test",
+        "description": "Quickly check your blinking to spot dryness or fatigue and get the right care or product.",
+        "buttonText": "Start Testing"
+      }
+    },
+    "productsSlider": {
+      "common": {
+        "discover": "Discover",
+        "navigation": {
+          "previous": "Previous slide",
+          "next": "Next slide"
+        }
+      },
+      "slides": [
+        {
+          "title": "Deep Freeze Range",
+          "id": "24"
+        },
+        {
+          "title": "Deep Heat Range",
+          "id": "23"
+        },
+        {
+          "title": "Hada Labo Tokyo",
+          "id": "26"
+        },
+        {
+          "title": "Deep Relief Range",
+          "id": "25"
+        },
+        {
+          "title": "Rohto Range",
+          "id": "27"
+        }
+      ]
+    },
+    "suitableSlider": {
+      "slide1": {
+        "title": "Find a  ",
+        "titleHighlight": "suitable",
+        "title-p2": "product for you",
+        "description": "Your Skin is Unique. Your Skincare Should Be Too. With thousands of skincare options available, finding the right products can feel overwhelming. That's why we're here to help. Whether you're dealing with dryness, acne, sensitivity, or just looking to enhance your natural glow — we'll guide you to the products that suit your skin.",
+        "button": "VIEW ALL"
+      },
+      "slide2": {
+        "title": "Mind Your Back ",
+        "titleHighlight": "5 Simple S.T.E.P.S",
+        "description": "Your back does more than support you — it reflects your overall wellness. Poor posture can lead to tension, skin creasing, and neglected self-care. At Mentholatum, we encourage full-body care. Stretch regularly, sit mindfully, and don't forget to cleanse and moisturize your back.",
+        "button": "Shop Now"
+      },
+      "slide3": {
+        "title": "Check if you have ",
+        "titleHighlight": "Dry Eye",
+        "description": "Feeling dryness, burning, or tired eyes—especially after screen time? You might have dry eye. Take 2 minutes to check!",
+        "button": "Check Now"
+      }
+    },
+    "videosSection": {
+      "videoCards": {
+        "card1": {
+          "title": "For the sake of your eyes",
+          "subtitle": "#ROHTO",
+          "thumbnailAlt": "For the sake of your eyes - Rohto"
+        },
+        "card2": {
+          "title": "Working Mom",
+          "subtitle": "#DEEPHEAT",
+          "thumbnailAlt": "Video Thumbnail"
+        },
+        "card3": {
+          "title": "Tennis Tournament",
+          "subtitle": "#DEEPFREEZE",
+          "thumbnailAlt": "Video Thumbnail"
+        },
+        "watchButton": "WATCH VIDEO"
+      },
+      "dialog": {
+        "closeLabel": "Close dialog",
+        "videoPlayer": {
+          "loading": "Loading video player..."
+        }
+      },
+      "about": {
+        "sectionTitle": "About Us",
+        "mainHeading": "WE ARE FOR",
+        "mainHeadingHighlight": "SELF CARE FIRST",
+        "description": "Because nurturing yourself isn't a luxury, it's the foundation for living fully, loving deeply, and giving your best to the world.",
+        "discoverMore": "Discover More"
+      }
+    },
+    "bestSellers": {
+      "eyebrow": "Best Sellers",
+      "shopAll": "Shop all",
+      "products": [
+        {
+          "brand": "Deep Heat",
+          "name": "Deep Heat Rub",
+          "price": "SAR 12.50"
+        },
+        {
+          "brand": "Deep Heat",
+          "name": "Deep Heat Patch",
+          "price": "SAR 18.00"
+        },
+        {
+          "brand": "Deep Heat",
+          "name": "Deep Heat Spray",
+          "price": "SAR 21.00"
+        },
+        {
+          "brand": "Deep Heat",
+          "name": "Deep Heat Muscle Rescue",
+          "price": "SAR 24.00"
+        }
+      ],
+      "headingBefore": "Most Trusted",
+      "headingRed": "Products"
+    },
+    "whyMentholatum": {
+      "eyebrow": "Why Mentholatum",
+      "headingLine1": "Healthcare backed by science,",
+      "headingLine2Before": "shaped by 130 years of",
+      "headingRed": "practice",
+      "features": {
+        "globalExpertise": {
+          "title": "Global expertise",
+          "description": "More than a century of healthcare innovation across 40+ countries."
+        },
+        "effectiveFormulations": {
+          "title": "Effective formulations",
+          "description": "Developed in our R&D labs to deliver fast, targeted, measurable results."
+        },
+        "trustedWorldwide": {
+          "title": "Trusted worldwide",
+          "description": "Millions rely on Mentholatum products every single day."
+        }
+      }
+    },
+    "customerStories": {
+      "eyebrow": "Real Stories. Real Results.",
+      "headingBefore": "Watch Our Customer",
+      "headingRed": "Stories",
+      "card1Title": "For the sake of your eyes",
+      "card2Title": "Working Mom",
+      "card3Title": "Tennis Tournament"
+    },
+    "testimonials": {
+      "eyebrow": "Real People, Real Relief",
+      "headingRed": "Loved by",
+      "headingAfter": "the people who use us most.",
+      "headingAfterLine1": "the people",
+      "headingAfterLine2": "who use us most.",
+      "writeReview": "Write a Reviews"
+    },
+    "reviewModal": {
+      "title": "Share Your Feedback",
+      "close": "Close",
+      "overallRating": "Overall Rating",
+      "yourReview": "Your Review",
+      "reviewPlaceholder": "Your comments",
+      "addVideo": "Add a video",
+      "addPhoto": "Add a photo",
+      "or": "Or",
+      "name": "Name",
+      "email": "Your email",
+      "jobTitle": "Job title",
+      "submit": "Submit review",
+      "submitting": "Submitting...",
+      "errorMessage": "Failed to submit your review. Please try again later.",
+      "thankYouTitle": "Thank you!",
+      "thankYouText": "Your review has been submitted successfully.",
+      "continue": "Continue"
+    },
+    "blogsV2": {
+      "eyebrow": "Health & Wellness Hub",
+      "headingBefore": "Read, ",
+      "headingRed": "learn",
+      "headingAfter": ", feel better.",
+      "viewAll": "All articles",
+      "readMore": "Read More",
+      "minRead": "min read",
+      "defaultCategory": "Health"
+    },
+    "ctaBanner": {
+      "eyebrow": "Self Care Starts Today",
+      "headingBefore": "The right solution for ",
+      "headingBlue": "every day, every body",
+      "subtext": "Find what works for you — fast, science-backed and trusted by generations.",
+      "shopBtn": "Shop Now"
+    },
+    "videoHighlight": {
+      "title": "Watch Our Story",
+      "playLabel": "Play video"
+    }
+  },
+  "blogsSection": {
+    "header": {
+      "label": "Our Blogs",
+      "title": "THE LATEST UPDATES",
+      "viewAll": "VIEW ALL"
+    },
+    "blogCard": {
+      "imageAlt": "Blog Image",
+      "readMore": "Read More"
+    }
+  },
+  "about": {
+    "heroTitle": "Specialists in family healthcare for over 130 years",
+    "whoWeAre": {
+      "sectionTitle": "Who We Are",
+      "mainHeading": "We are A specialised global company",
+      "paragraph1": "We are a specialised global company dedicated to improving the health and wellness of people throughout the world with effective, innovative and accessible products. Our UK site located in Scotland, is the home of the iconic Deep Heat brand. Here we develop, manufacture and market healthcare products for our UK, European, African and Middle Eastern markets.",
+      "paragraph2": "Innovation is at the heart of what we do. Our consumer research helps drive our passion to create and develop meaningful products and solutions using the latest ingredients, packaging and technology, while being mindful of our sustainability commitments and goals. We are specialists in muscle and joint care and Rohto are world leaders in eyecare and skincare. All our products are designed so you can feel the difference when you use them.",
+      "paragraph3": "Life is for living and our vision is to help everyone live a healthier, happier life with respect and compassion for our environment and society."
+    },
+    "ourHistory": {
+      "sectionTitle": "About Us",
+      "mainHeading": "OUR HISTORY",
+      "mentholatumHistory": "The Mentholatum Company was founded in 1889, Wichita, Kansas making soaps and toiletries then expanded into healthcare products. It has grown into a global health and wellness company, with manufacturing facilities across five locations globally and products marketed and sold in over 150 countries. The company was acquired by Rohto Pharmaceutical Company, Ltd. in 1988.",
+      "rohtoHistory": "Founded in 1899 in Osaka, Japan – Rohto pioneered over the counter medicines and consumer healthcare products. It is now the second largest health company in Japan - establishing its position as a world leader in manufacturing and marketing of pharmaceuticals, eyecare, cosmetics, skincare and healthcare products."
+    },
+    "ourPhilosophy": {
+      "sectionTitle": "Our Philosophy",
+      "events": {
+        "supportingSociety": {
+          "title": "Supporting Society",
+          "description": "We work wholeheartedly to support society, to help create a better world."
+        },
+        "trustAndRespect": {
+          "title": "Trust and Respect",
+          "description": "We place the highest importance in earning the trust and respect of our associates and customers"
+        },
+        "happyCustomers": {
+          "title": "Happy Customers",
+          "description": "We delight in creating meaningful products for our customers."
+        },
+        "ourPeople": {
+          "title": "Our People",
+          "description": "Our people are our greatest asset. Our hard-working culture, spirit of close cooperation, determination and passion drives the company."
+        },
+        "meaningfulExistence": {
+          "title": "Meaningful Existence",
+          "description": "We firmly pledge to serve our colleagues, customers, society and the environment, and are thankful for our meaningful existence."
+        },
+        "continuousImprovement": {
+          "title": "Continuous Improvement",
+          "description": "We are resolved to strive for continuous improvement"
+        },
+        "relentlessPassion": {
+          "title": "Relentless Passion",
+          "description": "We take pride in setting high goals"
+        }
+      }
+    }
+  },
+  "blogs": {
+    "pageTitle": "BLOGS",
+    "readMore": "Read More",
+    "loadMore": "Read More"
+  },
+  "brands": {
+    "heroTitle": "OUR BRANDS",
+    "deep_heat": {
+      "title": "Deep Heat Range",
+      "description": "Deep Heat is the UK's No.1 selling topical heat therapy brand. Offering a range of products designed to provide effective targeted relief with the relaxing benefits of heat therapy. Heat increases blood flow to the affected area providing oxygen and nutrients to loosen and soften muscles, helping restore movement..",
+      "shop_now": "Shop Now",
+      "learn_more": "Learn More"
+    },
+    "deep_freeze": {
+      "title": "Deep Freeze Range",
+      "description": "Deep Freeze is the UK's No.1 selling topical freeze brand. The products are suitable for backs, neck & shoulder and legs & feet and provide the benefits of cooling, soothing relief.",
+      "shop_now": "Shop Now",
+      "learn_more": "Learn More"
+    },
+    "deep_relief": {
+      "title": "Deep Relief Range",
+      "description": "Deep Relief is a range of products that provide cooling, soothing relief. Deep Relief Anti-inflammatory Gel and Deep Relief Joint Pain Gel are medicines that contain 2 painkilling ingredients providing powerful, targeted relief from pain and inflammation. Deep Relief Actiflex Patch is a drug free hydrogel patch that provides fast cooling and soothes for up to 12 hours.",
+      "shop_now": "Shop Now",
+      "learn_more": "Learn More"
+    },
+    "hada_labo": {
+      "title": "Hada Labo Tokyo Range",
+      "description": "Hada Labo Tokyo™ contains multiple types of Hyaluronic Acid; wonder ingredients that quench thirsty, dry skin at multiple levels. A proper drink for your skin, if you like. HA helps hydrate and plump your skin. But our special combination of HAs SUPER hydrates and plumps your skin from the inside out. Goodbye dry, hello glow.",
+      "shop_now": "Shop Now",
+      "learn_more": "Learn More"
+    },
+    "rohto": {
+      "title": "Rohto Eyecare Range",
+      "description": "Rohto Dry Aid - from the world's No1 Eye care brand, is an advanced dry eye relief drop which hydrates, restores and protects. Rohto Dry Aid relieves 8 symptoms of dry eye and provides long lasting soothing relief for up to 12 hours.",
+      "shop_now": "Shop Now",
+      "learn_more": "Learn More"
+    }
+  },
+  "symptom": {
+    "header": {
+      "title": "Discover what product to use, where and how",
+      "description": "Quickly check which of our products might suit you best.",
+      "howToUse": {
+        "title": "HOW TO USE",
+        "steps": {
+          "click": "Click on the area of interest",
+          "discover": "Discover which product to use"
+        }
+      }
+    },
+    "pain_relief": {
+      "hands_and_fingers": {
+        "title": "Hands and fingers",
+        "description": "Soothing relief for hands and fingers.",
+        "products": {
+          "deep_freeze_cold_gel": {
+            "name": "Deep Freeze Cold Gel",
+            "description": "Provides fast acting cooling relief from minor aches in muscles and joints.",
+            "slug": "deep-freeze-cold-gel"
+          },
+          "deep_relief_anti_inflammatory_gel": {
+            "name": "Deep Relief Anti-inflammatory Gel",
+            "description": "Powerful, targeted pain and inflammation relief. Starts to work in 10 minutes.",
+            "slug": "deep-relief-anti-inflammatory-gel"
+          }
+        }
+      },
+      "lower_legs": {
+        "title": "Lower legs",
+        "description": "Long days and busy lives can cause minor aches in our legs making them feel tired and heavy. Soothe and relieve with fast acting, targeted relief.",
+        "products": {
+          "deep_heat_pain_relief_spray": {
+            "name": "Deep Heat Pain Relief Spray",
+            "description": "For the relief of pain in muscles, tendons, joints or bones. Can be used before or after exercise.",
+            "slug": "deep-heat-pain-relief-spray"
+          },
+          "deep_freeze_cold_spray": {
+            "name": "Deep Freeze Cold Spray",
+            "description": "Provides fast acting cooling relief for minor aches in muscles and joints. Can be used immediately after exercise.",
+            "slug": "deep-freeze-cold-spray"
+          }
+        }
+      },
+      "ankles": {
+        "title": "Ankles",
+        "description": "Ankles are weight-bearing and work hard to keep the body moving so be sure to look after them when they need attention.",
+        "products": {
+          "deep_freeze_cold_patch": {
+            "name": "Deep Freeze Cold Patch",
+            "description": "Provides long lasting cooling relief.",
+            "slug": "deep-freeze-cold-patch"
+          }
+        }
+      },
+      "hips": {
+        "title": "Hips",
+        "description": "Hips carry our weight and are hard working so it is no surprise that soothing relief might be needed at times.",
+        "products": {
+          "deep_relief_actiflex_patch": {
+            "name": "Deep Relief Actiflex Patch",
+            "description": "Drug-free, fast acting cooling relief. Soothes up to 12 hours.",
+            "slug": "deep-relief-actiflex-patch"
+          }
+        }
+      },
+      "feet": {
+        "title": "Feet",
+        "description": "With the average person taking up to 10,000 steps a day, our feet are likely to need soothing relief after a long day.",
+        "products": {
+          "deep_freeze_cold_gel": {
+            "name": "Deep Freeze Cold Gel",
+            "description": "Provides fast acting cooling relief from minor aches in muscles and joints.",
+            "slug": "deep-freeze-cold-gel"
+          }
+        }
+      },
+      "back": {
+        "title": "Back",
+        "description": "Backs are made for moving however they sometimes need soothing relief.",
+        "products": {
+          "deep_heat_pain_relief_back_patch": {
+            "name": "Deep Heat Pain Relief Back Patch",
+            "description": "Provides long lasting, targeted, odourless, drug-free pain relief for up to 16 hours - for stiff, aching backs.",
+            "slug": "deep-heat-pain-relief-back-patch"
+          },
+          "deep_heat_warming_belt": {
+            "name": "Deep Heat Warming Belt",
+            "description": "Provides long lasting, odourless, drug-free, warming pain relief for up to 12 hours - with a non-stick application.",
+            "slug": "deep-heat-warming-belt"
+          },
+          "deep_relief_anti_inflammatory_gel": {
+            "name": "Deep Relief Anti-inflammatory Gel",
+            "description": "Powerful, targeted pain and inflammation relief. Starts to work in 10 minutes.",
+            "slug": "deep-relief-anti-inflammatory-gel"
+          },
+          "deep_freeze_cold_patch_back": {
+            "name": "Deep Freeze Cold Patch",
+            "description": "Soothing relief for the back. Can be used in pregnancy, always check new symptoms with your midwife/GP.",
+            "slug": "deep-freeze-cold-patch"
+          }
+        }
+      },
+      "neck_and_shoulders": {
+        "title": "Neck and shoulders",
+        "description": "Tired, tight, tense neck and shoulder muscles are often caused by the demands of everyday life - occupation and poor posture included.",
+        "products": {
+          "deep_heat_muscle_massage_roll_on": {
+            "name": "Deep Heat Muscle Massage Roll-on Lotion",
+            "description": "Convenient, modern roll-on format which provides heat therapy plus massage therapy.",
+            "slug": "deep-heat-muscle-massage-roll-on-lotion"
+          },
+          "deep_heat_pain_relief_heat_patch": {
+            "name": "Deep Heat Pain Relief Heat Patch",
+            "description": "Provides long lasting, targeted, odourless pain relief for up to 16 hours.",
+            "slug": "deep-heat-pain-relief-heat-patch"
+          }
+        }
+      },
+      "muscles": {
+        "title": "Muscles",
+        "description": "Tired and tense muscles are often brought on by everyday life.",
+        "products": {
+          "deep_freeze_cold_gel": {
+            "name": "Deep Freeze Cold Gel",
+            "description": "Provides fast acting cooling relief from minor aches in muscles and joints.",
+            "slug": "deep-freeze-cold-gel"
+          },
+          "deep_heat_heat_rub": {
+            "name": "Deep Heat Rub",
+            "description": "Provides targeted, warming relief to help ease tight, knotted muscles.",
+            "slug": "deep-heat-rub"
+          }
+        }
+      },
+      "thighs": {
+        "title": "Thighs",
+        "description": "Thigh muscles play a key role in our body so it is important to look after them when needed.",
+        "products": {
+          "deep_heat_heat_rub": {
+            "name": "Deep Heat Rub",
+            "description": "Fast relief from muscular ache and pains",
+            "slug": "deep-heat-rub"
+          },
+          "deep_heat_pain_relief_spray": {
+            "name": "Deep Heat Pain Relief Spray",
+            "description": "For the relief of pain in muscles, tendons, joints or bones. Can be used before or after exercise.",
+            "slug": "deep-heat-pain-relief-spray"
+          },
+          "deep_freeze_cold_spray": {
+            "name": "Deep Freeze Cold Spray",
+            "description": "Fast acting cooling relief from minor aches in muscles and joints. Can be used immediately after exercise.",
+            "slug": "deep-freeze-cold-spray"
+          },
+          "deep_freeze_cold_gel": {
+            "name": "Deep Freeze Cold Gel",
+            "description": "Provides fast acting cooling relief from minor aches in muscles and joints.",
+            "slug": "deep-freeze-cold-gel"
+          }
+        }
+      },
+      "joints": {
+        "title": "Joints",
+        "description": "Joints enable our body to move and at times - for some of us, soothing relief might be needed.",
+        "products": {
+          "deep_freeze_cold_gel": {
+            "name": "Deep Freeze Cold Gel",
+            "description": "Provides fast acting cooling relief from minor aches in muscles and joints.",
+            "slug": "deep-freeze-cold-gel"
+          },
+          "deep_relief_joint_pain_gel": {
+            "name": "Deep Relief Joint Pain Gel",
+            "description": "Provides effective relief of pain from non-serious arthritis.",
+            "slug": "deep-relief-anti-inflammatory-gel"
+          },
+          "deep_relief_actiflex_patch": {
+            "name": "Deep Relief Actiflex Patch",
+            "description": "Drug-free, fast acting cooling relief. Soothes up to 12 hours.",
+            "slug": "deep-relief-actiflex-patch"
+          }
+        }
+      }
+    }
+  },
+  "shop": {
+    "shopNow": "Shop now",
+    "availableCountriesHeader": "Available Countries",
+    "productAvailableText": "This product is available in the following countries:",
+    "buyNow": "Buy Now",
+    "availableInPharmacies": "Available in Pharmacies",
+    "notAvailable": "Not available at the moment"
+  },
+  "contact": {
+    "hero": {
+      "title": "Contact Us",
+      "intro": "Our sales teams across the globe would love to hear from you.",
+      "description": "The Mentholatum Company Ltd, in East Kilbride, Scotland is responsible for the sale and distribution of quality healthcare products in the following regions: The United Kingdom, Ireland, Scandinavia, Mainland Europe, Eastern Europe (Russia and Former Soviet States), Africa and The Middle East."
+    },
+    "contactForm": {
+      "sectionTitle": "Contact Us",
+      "subtitle": "LET’S GET IN TOUCH",
+      "name": "Name",
+      "email": "Email",
+      "type": "Type of Enquiry",
+      "reason": "Reason for Contacting",
+      "submit": "SUBMIT",
+      "successMessage": "Your contact request has been sent successfully. We will get back to you soon."
+    },
+    "regions": {
+      "middleEast": "MENA & South Asia"
+    },
+    "labels": {
+      "phone": "Phone",
+      "email": "Email"
+    },
+    "countries": {
+      "bahrain": {
+        "name": "Bahrain",
+        "distributors": [
+          {
+            "company": "Jaffar Pharmacy",
+            "address": "Building 2616, Road 855, Wadyan 608. Sitra, Bahrain",
+            "phone": "+97317731415",
+            "email": "jhruyan@jaffar-h-ruyan.com"
+          }
+        ]
+      },
+      "jordan": {
+        "name": "Jordan",
+        "distributors": [
+          {
+            "company": "Khoury Drug Store",
+            "address": "Umm Metawee Al-Aslameyah St. 8, Amman, Jordan",
+            "phone": "+96265827015",
+            "email": "info@khds.jo"
+          }
+        ]
+      },
+      "kuwait": {
+        "name": "Kuwait",
+        "distributors": [
+          {
+            "company": "Mohamed N. Al-Hajery & Sons Ltd",
+            "address": "Shuwaikh Industrial Area 3, Block D, Bldg No. 73, St. No. 67, P.O.Box 152, Safat 13002, Kuwait",
+            "phone": "+9654831000",
+            "email": "abdullah.mismar@hajery.com"
+          }
+        ]
+      },
+      "oman": {
+        "name": "Oman",
+        "distributors": [
+          {
+            "company": "Taiba Pharmacy",
+            "address": "Head office 564 Russayl Industrial estate, Muscat, Oman",
+            "phone": "+96824442222",
+            "email": "customer.service@taibahealthcare.com"
+          },
+          {
+            "company": "Muscat Pharmacy & Stores LLC",
+            "address": "PO Box 438, PC 100, Muscat 100, Oman",
+            "phone": "+96824814501",
+            "email": "myahya@mpmct.com"
+          }
+        ]
+      },
+      "qatar": {
+        "name": "Qatar",
+        "distributors": [
+          {
+            "company": "Gulf Technical Trading",
+            "address": "P.O. Box 22234, Doha, Qatar",
+            "phone": "+974414664 / +974414088 / +97444414088",
+            "email": "charisma.salariosa@gulftechtrading.com"
+          },
+          {
+            "company": "International Medical Company",
+            "address": "819 Haloul st, Zone 56, Building 168, Al-Maamoura",
+            "phone": "+97444291555",
+            "email": "info@imcqatar.com"
+          }
+        ]
+      },
+      "saudi": {
+        "name": "Saudi Arabia",
+        "distributors": [
+          {
+            "company": "Exeo health Care",
+            "address": "Sharafiyyah District Almaamoun Builiding ali Bin Abi Taleb Street ,PO Box: 19435, Jeddah",
+            "phone": "+966122316163",
+            "email": "info@exeohc.com"
+          }
+        ]
+      },
+      "uae": {
+        "name": "United Arab Emirates",
+        "distributors": [
+          {
+            "company": "GULF DRUG LLC.",
+            "address": "Gulf Drug Tower, 2nd Street, Next to Saleh Bin Lahej Building, Al Barsha 1, Dubai, UAE.",
+            "phone": "+971569968766",
+            "email": "info@gulfdrug.com"
+          }
+        ]
+      },
+      "morocco": {
+        "name": "Morocco",
+        "distributors": [
+          {
+            "company": "Iphabiotics",
+            "address": "6, rue Ibn Khalikane, 20340, Quartier: Palmier, Casablanca, Maroc",
+            "phone": "+212522453200",
+            "email": "contact@cooperpharma.ma"
+          }
+        ]
+      },
+      "palestine": {
+        "name": "Palestine",
+        "distributors": [
+          {
+            "company": "Al Rowwad For Medial Supplies & Services",
+            "address": "Shareket Al Rowwad, Al-Rawdah St., Nablus, Palestine",
+            "phone": "+970923377227",
+            "email": "m.tashtoush@rowwadmss.com"
+          }
+        ]
+      },
+      "pakistan": {
+        "name": "Pakistan",
+        "distributors": [
+          {
+            "company": "Titlis Pharma",
+            "address": "528-A, Sundar Industrial Estate, Raiwind Road, Lahore, Pakistan",
+            "phone": "+923077574843",
+            "email": "faisal@titlispharma.com"
+          }
+        ]
+      },
+      "egypt": {
+        "name": "Egypt",
+        "distributors": [
+          {
+            "company": "Rotabiogen For Pharmaceutical Investment & Chemicals",
+            "address": "39 Gamal Eldien Kassim Street, Nasr City, Cairo, Egypt",
+            "phone": "+20222871991",
+            "email": "hussien.khaled@hefnypharmagroup.com"
+          }
+        ]
+      },
+      "iraq": {
+        "name": "Iraq",
+        "distributors": [
+          {
+            "company": "Global Health",
+            "address": "Queen Alla Int. Airport, Duty Free Zone - In Transit, P.O. Box 852098, Amman 11185, Jordan",
+            "phone": "+962795009061",
+            "email": "jiriesm@globalhealth-fz.com"
+          }
+        ]
+      },
+      "libya": {
+        "name": "Libya",
+        "distributors": [
+          {
+            "company": "Aeeade Alshefa",
+            "address": "Head office Ben Ashor street, Tripoli, Libya",
+            "phone": "+218213620426",
+            "email": "info@aa.med.ly"
+          }
+        ]
+      }
+    }
+  },
+  "footer": {
+    "brands": {
+      "title": "BRANDS",
+      "items": {
+        "deepHeat": "Deep Heat",
+        "deepFreeze": "Deep Freeze",
+        "deepRelief": "Deep Relief",
+        "hadaLabo": "Hada Labo Tokyo",
+        "rohto": "Rohto",
+        "shop": "Shop"
+      }
+    },
+    "mentholatum": {
+      "title": "MENTHOLATUM",
+      "items": {
+        "discover": "Discover",
+        "symptomChecker": "Symptom Checker",
+        "rohtoMentholatum": "Rohto Mentholatum",
+        "dax": "DAX Cosmetics"
+      }
+    },
+    "customerCare": {
+      "title": "CUSTOMER CARE",
+      "items": {
+        "terms": "Terms and Conditions",
+        "contact": "Contact",
+        "privacy": "Privacy Policy"
+      }
+    },
+    "stayInformed": {
+      "title": "STAY INFORMED",
+      "description": "Sign up to stay up-to-date with all things",
+      "placeholder": "Enter Your Email Address",
+      "agree": "I agree to the",
+      "privacyLink": "Privacy Policy"
+    },
+    "bottom": {
+      "copyright": "© 2026 The Mentholatum Company. All rights reserved.",
+      "dev": "Website Design & Development by",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "cookies": "Cookies"
+    },
+    "description": "Caring for the world since 1889. Pain relief, eye care and skincare formulated with care.",
+    "emailPlaceholder": "Your email",
+    "subscribe": "Subscribe",
+    "shop": {
+      "title": "Shop",
+      "products": "Products",
+      "brands": "Brands",
+      "bestSellers": "Best Sellers",
+      "newArrivals": "New Arrivals"
+    },
+    "help": {
+      "title": "Help",
+      "symptomChecker": "Symptom Checker",
+      "findPharmacy": "Find a Pharmacy",
+      "contactUs": "Contact Us",
+      "faqs": "FAQs"
+    },
+    "company": {
+      "title": "Company",
+      "aboutUs": "About Us",
+      "ourScience": "Our Science",
+      "sustainability": "Sustainability",
+      "faqs": "FAQs"
+    },
+    "read": {
+      "title": "Read",
+      "wellnessHub": "Wellness Hub",
+      "blog": "Blog",
+      "press": "Press",
+      "research": "Research"
+    }
+  },
+  "Single-brand": {
+    "title": "OUR PRODUCTS",
+    "learnMore": "Learn More"
+  },
+  "product": {
+    "brand": "Brand",
+    "shopNow": "Shop now",
+    "about": "About",
+    "noFaq": "No frequently asked questions available for this product.",
+    "availableIn": "Available Countries",
+    "availability": {
+      "message": "This product is available in the following countries:"
+    },
+    "buyNow": "Buy Now",
+    "availableInPharmacies": "Available in Pharmacies",
+    "notAvailable": "Not available at the moment",
+    "related": {
+      "title": "Discover the power of",
+      "cta": "Learn More"
+    },
+    "symptomChecker": {
+      "title": "Symptom Checker",
+      "description": "Find a suitable product for you",
+      "cta": "See More"
+    }
+  },
+  "productDetail": {
+    "breadcrumb": {
+      "home": "Home"
+    },
+    "reviewsCount": "(1240)",
+    "shopNow": "Shop Now",
+    "accordion": {
+      "details": "Product Details",
+      "returns": "Returns and Exchanges"
+    },
+    "features": [
+      {
+        "title": "Fast Cooling Relief"
+      },
+      {
+        "title": "Easy To Apply"
+      },
+      {
+        "title": "Up to 3H Comfort"
+      },
+      {
+        "title": "Targeted Relief"
+      },
+      {
+        "title": "Drug-Free"
+      },
+      {
+        "title": "Muscle & Joint Care"
+      }
+    ],
+    "seeInAction": "See It In Action",
+    "loveIt": {
+      "heading": "Why You'll Love It",
+      "items": [
+        {
+          "title": "Long-Lasting Cooling",
+          "description": "Provides a refreshing cooling sensation that lasts for up to 3 hours."
+        },
+        {
+          "title": "Ice-Like Relief",
+          "description": "Delivers convenient cooling comfort without the hassle of ice packs."
+        },
+        {
+          "title": "Comfortable Fit",
+          "description": "Flexible adhesive design stays securely where you need it most."
+        },
+        {
+          "title": "Drug-Free Solution",
+          "description": "A simple, non-medicated option for everyday comfort and recovery."
+        }
+      ]
+    },
+    "areas": {
+      "eyebrow": "Where To Use",
+      "heading": "Suitable For These Areas",
+      "note": "Provides targeted cooling comfort for these commonly affected areas.",
+      "items": [
+        {
+          "label": "Back"
+        },
+        {
+          "label": "Neck & Shoulders"
+        },
+        {
+          "label": "Legs"
+        },
+        {
+          "label": "Feet"
+        }
+      ]
+    },
+    "howItWorks": {
+      "eyebrow": "How To Use",
+      "heading": "How It Works",
+      "steps": [
+        {
+          "description": "Apply the patch to clean, dry skin."
+        },
+        {
+          "description": "The cooling sensation begins within minutes."
+        },
+        {
+          "description": "Enjoy continuous comfort for up to 3 hours."
+        },
+        {
+          "description": "Remove the patch after use."
+        }
+      ]
+    },
+    "reviews": {
+      "heading": "Customer Reviews",
+      "average": "4.50 out of 5",
+      "writeReview": "Write a review",
+      "breakdown": [
+        {
+          "stars": 5,
+          "percent": 50,
+          "count": 1
+        },
+        {
+          "stars": 4,
+          "percent": 50,
+          "count": 1
+        },
+        {
+          "stars": 3,
+          "percent": 0,
+          "count": 0
+        },
+        {
+          "stars": 2,
+          "percent": 0,
+          "count": 0
+        },
+        {
+          "stars": 1,
+          "percent": 0,
+          "count": 0
+        }
+      ]
+    }
+  },
+  "checker": {
+    "title": "Symptom Checker",
+    "description": "Find a suitable product for you",
+    "cta": "See More"
+  },
+  "blog": {
+    "breadcrumb": {
+      "home": "Homepage",
+      "blogs": "Blogs"
+    },
+    "share": {
+      "label": "Share:"
+    },
+    "loading": "Loading blog post..."
+  },
+  "primeng": {
+    "accept": "Yes",
+    "addRule": "Add Rule",
+    "am": "AM",
+    "apply": "Apply",
+    "cancel": "Cancel",
+    "choose": "Choose",
+    "chooseDate": "Choose Date",
+    "chooseMonth": "Choose Month",
+    "chooseYear": "Choose Year",
+    "clear": "Clear",
+    "completed": "Completed",
+    "contains": "Contains",
+    "custom": "Custom",
+    "dateAfter": "Date is after",
+    "dateBefore": "Date is before",
+    "dateFormat": "mm/dd/yy",
+    "dateIs": "Date is",
+    "dateIsNot": "Date is not",
+    "dayNames": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "dayNamesMin": [
+      "Su",
+      "Mo",
+      "Tu",
+      "We",
+      "Th",
+      "Fr",
+      "Sa"
+    ],
+    "dayNamesShort": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ],
+    "emptyFilterMessage": "No results found",
+    "emptyMessage": "No available options",
+    "emptySearchMessage": "No results found",
+    "emptySelectionMessage": "No selected item",
+    "endsWith": "Ends with",
+    "equals": "Equals",
+    "fileChosenMessage": "{0} files",
+    "fileSizeTypes": [
+      "B",
+      "KB",
+      "MB",
+      "GB",
+      "TB",
+      "PB",
+      "EB",
+      "ZB",
+      "YB"
+    ],
+    "filter": "Filter",
+    "firstDayOfWeek": 0,
+    "gt": "Greater than",
+    "gte": "Greater than or equal to",
+    "lt": "Less than",
+    "lte": "Less than or equal to",
+    "matchAll": "Match All",
+    "matchAny": "Match Any",
+    "medium": "Medium",
+    "monthNames": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "monthNamesShort": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "nextDecade": "Next Decade",
+    "nextHour": "Next Hour",
+    "nextMinute": "Next Minute",
+    "nextMonth": "Next Month",
+    "nextSecond": "Next Second",
+    "nextYear": "Next Year",
+    "noFileChosenMessage": "No file chosen",
+    "noFilter": "No Filter",
+    "notContains": "Not contains",
+    "notEquals": "Not equals",
+    "now": "Now",
+    "passwordPrompt": "Enter a password",
+    "pending": "Pending",
+    "pm": "PM",
+    "prevDecade": "Previous Decade",
+    "prevHour": "Previous Hour",
+    "prevMinute": "Previous Minute",
+    "prevMonth": "Previous Month",
+    "prevSecond": "Previous Second",
+    "prevYear": "Previous Year",
+    "reject": "No",
+    "removeRule": "Remove Rule",
+    "searchMessage": "{0} results are available",
+    "selectionMessage": "{0} items selected",
+    "showMonthAfterYear": false,
+    "startsWith": "Starts with",
+    "strong": "Strong",
+    "today": "Today",
+    "upload": "Upload",
+    "weak": "Weak",
+    "weekHeader": "Wk",
+    "aria": {
+      "cancelEdit": "Cancel Edit",
+      "close": "Close",
+      "collapseLabel": "Collapse",
+      "collapseRow": "Row Collapsed",
+      "editRow": "Edit Row",
+      "expandLabel": "Expand",
+      "expandRow": "Row Expanded",
+      "falseLabel": "False",
+      "filterConstraint": "Filter Constraint",
+      "filterOperator": "Filter Operator",
+      "firstPageLabel": "First Page",
+      "gridView": "Grid View",
+      "hideFilterMenu": "Hide Filter Menu",
+      "jumpToPageDropdownLabel": "Jump to Page Dropdown",
+      "jumpToPageInputLabel": "Jump to Page Input",
+      "lastPageLabel": "Last Page",
+      "listLabel": "Option List",
+      "listView": "List View",
+      "moveAllToSource": "Move All to Source",
+      "moveAllToTarget": "Move All to Target",
+      "moveBottom": "Move Bottom",
+      "moveDown": "Move Down",
+      "moveToSource": "Move to Source",
+      "moveToTarget": "Move to Target",
+      "moveTop": "Move Top",
+      "moveUp": "Move Up",
+      "navigation": "Navigation",
+      "next": "Next",
+      "nextPageLabel": "Next Page",
+      "nullLabel": "Not Selected",
+      "otpLabel": "Please enter one time password character {0}",
+      "pageLabel": "Page {page}",
+      "passwordHide": "Hide Password",
+      "passwordShow": "Show Password",
+      "previous": "Previous",
+      "prevPageLabel": "Previous Page",
+      "removeLabel": "Remove",
+      "rotateLeft": "Rotate Left",
+      "rotateRight": "Rotate Right",
+      "rowsPerPageLabel": "Rows per page",
+      "saveEdit": "Save Edit",
+      "scrollTop": "Scroll Top",
+      "selectAll": "All items selected",
+      "selectLabel": "Select",
+      "selectRow": "Row Selected",
+      "showFilterMenu": "Show Filter Menu",
+      "slide": "Slide",
+      "slideNumber": "{slideNumber}",
+      "star": "1 star",
+      "stars": "{star} stars",
+      "trueLabel": "True",
+      "unselectAll": "All items unselected",
+      "unselectLabel": "Unselect",
+      "unselectRow": "Row Unselected",
+      "zoomImage": "Zoom Image",
+      "zoomIn": "Zoom In",
+      "zoomOut": "Zoom Out"
+    }
+  },
+  "privacy_policy": {
+    "title": "Privacy Policy",
+    "subtitle": "Mentholatum Limited Privacy Policy & Website Terms",
+    "introduction": {
+      "title": "Introduction",
+      "description": "Location and Registration: Mentholatum Limited (\"Mentholatum Company\") is situated at 1 Redwood Street, Peel Park Campus, East Kilbride, G74 5PE, Scotland, United Kingdom. It is registered in England under number 197071."
+    },
+    "data_privacy": {
+      "title": "Data Privacy",
+      "description": "Data Controller: Mentholatum Ltd is responsible for your personal data. We deeply value your privacy."
+    },
+    "data_collection": {
+      "title": "Data Collection",
+      "description": "We gather:\n- Types of information you submit via enquiry forms on our website, such as your name, email, contact details, and the nature of your enquiry\n- Traffic, location, and other metadata from your visits to our website"
+    },
+    "usage": {
+      "title": "Usage",
+      "description": "Your data enables us to better enhance your inquiries, enhance our offerings, perform marketing research, and comply with legal obligations. We also comply with various digital and regulatory standards."
+    },
+    "data_retention": {
+      "title": "Data Retention",
+      "description": "Data from medical product inquiries is held indefinitely for legal reasons. Medical device inquiry data is retained for six years. Other inquiries are removed 12 months after resolution."
+    },
+    "data_sharing": {
+      "title": "Data Sharing",
+      "description": "We share personal data across your visits with third parties. This could be to legal services, to address your inquiries, or to ensure the security of Mentholatum Ltd. and our clients. Data sharing only aids in our connection with you and our business."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "description": "Our website uses cookies to enhance how the site usage. You can block these cookies in your browser settings."
+    },
+    "your_rights": {
+      "title": "Your Rights",
+      "description": "You have rights to:\n- Request a copy of your information\n- Make corrections to your data\n- Ask your data to be deleted\nFor any questions about your data or to exercise your rights, email privacy@mentholatum.co.uk. We typically require proof of identity and will reply within a month."
+    },
+    "limited_license": {
+      "title": "Limited License",
+      "description": "We grant you a non-exclusive, revocable license to personally access and use the Mentholatum website. This license is strictly personal and limits you to viewing the website, content operations, and/or engaging with online collection tools."
+    },
+    "policy_updates": {
+      "title": "Policy Updates",
+      "description": "This policy may be updated from time to time. The most recent update was on March 16, 2023."
+    },
+    "enforceability": {
+      "title": "Enforceability & Jurisdiction",
+      "description": "These you're browsing Mentholatum Limited with your data. Your privacy and security are of utmost importance to us."
+    }
+  },
+  "terms_conditions": {
+    "title": "Terms and Conditions",
+    "subtitle": "Thank you for visiting the Mentholatum website and your interest in our Mentholatum products (the “Products”).",
+    "description": "Access to the Mentholatum website is provided to you by The Mentholatum Company Limited having its principal place of business at 1 Redwood Avenue, Peel Park Campus, East Kilbride G74 5PE, Scotland, UK. Registered in England and Wales under Company Number: 197071 and having its registered office at Tricor Suite, 4th Floor, 50 Mark Lane, London, EC3R 7QR. VAT registration number: 208310014 (“The Mentholatum Company”, “we”, “our”, “us”).Please make sure that you read these terms and conditions and the documents referred to herein (the “Terms & Conditions”) carefully as by using the Mentholatum website, you are acknowledging that you have read, understood, and agreed, without limitation or qualification, to be bound by these Terms & Conditions."
+  },
+  "dax_cosmetics": {
+    "title": "DAX Cosmetics",
+    "subtitle": "One of Europe's leading cosmetic manufacturers.",
+    "paragraph1": "DAX Cosmetics is our sister company. Their mission is to develop and constantly improve skincare, body care and cosmetics based on the newest technology and, innovative ingredients and packaging.",
+    "paragraph2": "They endeavor to discover new technologies to fulfil consumer needs and to create top-quality products for markets worldwide.",
+    "paragraph3": "To learn more about Dax cosmetics and how they are embracing advancing cosmetic technologies follow the link to their Dax Cosmetics website."
+  },
+  "rd": {
+    "nav": {
+      "home": "Home",
+      "store": "Store",
+      "locations": "Locations",
+      "about": "About Us",
+      "blog": "Blog",
+      "contact": "Contact Us",
+      "menu": "Menu",
+      "close": "Close",
+      "language": "Language",
+      "country": "Country",
+      "chooseCountry": "Choose your country"
+    },
+    "common": {
+      "shopNow": "Shop Now",
+      "whereToBuy": "Where To Buy",
+      "shopAll": "Shop All Products",
+      "explore": "Explore products",
+      "exploreBrand": "Explore Brand",
+      "readMore": "Read More",
+      "prev": "Previous",
+      "next": "Next"
+    },
+    "hero": {
+      "kicker": "Mentholatum Arabia",
+      "title": "Relief, Care And Everyday Wellbeing",
+      "text": "Five trusted brands across muscle and joint care, sports recovery, eye care and skin care — available across the region.",
+      "stageEyebrow": "Five brands",
+      "stageWord": "RELIEF"
+    },
+    "brands": {
+      "heat": {
+        "name": "Deep Heat",
+        "tag": "Warms the area",
+        "desc": "For everyday muscular stiffness and tension.",
+        "label": "HEAT",
+        "kicker": "Warming relief",
+        "long": "Warming formulas for muscular stiffness and everyday tension."
+      },
+      "relief": {
+        "name": "Deep Relief",
+        "tag": "Targets the spot",
+        "desc": "For localised joint and muscle discomfort.",
+        "label": "RELIEF",
+        "kicker": "Targeted relief",
+        "long": "Targeted topical relief for joints and localised discomfort."
+      },
+      "freeze": {
+        "name": "Deep Freeze",
+        "tag": "Cools the area",
+        "desc": "For sport, training and recovery moments.",
+        "label": "COOLING",
+        "kicker": "Cooling relief",
+        "long": "Cooling gels and sprays for sport and recovery moments."
+      },
+      "rohto": {
+        "name": "Rohto",
+        "tag": "Eye refresh",
+        "desc": "Tired, dry eyes from screens and sun.",
+        "kicker": "Japanese eye care",
+        "long": "Eye care from Japan for tired eyes and long screen days."
+      },
+      "hada": {
+        "name": "Hada Labo Tokyo",
+        "tag": "Skin hydration",
+        "desc": "Hydration built for a dry climate.",
+        "kicker": "Japanese skin care",
+        "long": "Minimal skin care built around deep hydration."
+      }
+    },
+    "trust": [
+      "130+ Years of Expertise",
+      "Trusted Worldwide",
+      "Clinically Proven Solutions",
+      "Fast Acting Relief",
+      "Made With Care",
+      "Recommended by Pharmacists"
+    ],
+    "science": {
+      "eyebrow": "Science & heritage",
+      "p1": "Over a century of topical care",
+      "brand": "Mentholatum",
+      "p2": "has developed",
+      "p3": "topical and eye care products",
+      "since": "Since 1889,",
+      "p4": "with formulation and quality",
+      "p5": "standards carried across every brand we bring to the region",
+      "ticker": [
+        "Real results",
+        "Trusted care",
+        "Quick support",
+        "Easy access"
+      ]
+    },
+    "whatsNew": {
+      "eyebrow": "Latest",
+      "title": "What's new",
+      "tagNew": "New product",
+      "tagLaunch": "Launch"
+    },
+    "need": {
+      "eyebrow": "Find Your Solution",
+      "title": "Targeted care for your everyday concerns",
+      "c2": "Everyday stiffness, back and shoulder tension.",
+      "c4": "Tired, dry eyes from screens and sun.",
+      "c1": "Hydration built for a dry climate.",
+      "c3": "Cooling relief for training and recovery days."
+    },
+    "compare": {
+      "eyebrow": "Compare",
+      "title": "Which one is right for you?"
+    },
+    "quiz": {
+      "eyebrow": "Guided discovery",
+      "title": "Help me choose",
+      "heat": "Heat",
+      "freeze": "Freeze",
+      "dual": "Dual-action",
+      "eye": "Eye refresh",
+      "skin": "Skin hydration"
+    },
+    "discover": {
+      "eyebrow": "Five brands",
+      "title": "Discover our brands"
+    },
+    "best": {
+      "eyebrow": "Products",
+      "title": "Best selling products"
+    },
+    "film": {
+      "play": "Play the Mentholatum film",
+      "close": "Close video"
+    },
+    "reviews": {
+      "eyebrow": "Reviews",
+      "title": "What customers say",
+      "voices": "Patient voices",
+      "voicesText": "Thousands rely on us for honest support, smooth service and updated results.",
+      "count": "18k+ patients and counting"
+    },
+    "articles": {
+      "eyebrow": "Read & learn",
+      "title": "Read, Learn, Feel Better",
+      "tag": "Health & wellbeing"
+    },
+    "map": {
+      "eyebrow": "Global presence",
+      "hint": "Available in 10 countries · tap a country to see where to buy",
+      "hintMobile": "Tap a country to see where to buy",
+      "distributors": "Official distributors",
+      "noData": "Store list coming soon for this country.",
+      "setCountry": "Set as my country",
+      "selected": "Your country",
+      "seeAll": "See all countries on the map"
+    },
+    "cta": {
+      "title": "The right solution for every day, every body",
+      "text": "Find what works for you — fast, science-backed and trusted by generations."
+    },
+    "footer": {
+      "follow": "Follow us on",
+      "help": "Help",
+      "company": "Company",
+      "read": "Read",
+      "contact": "Contact Us",
+      "symptom": "Symptom Checker",
+      "locations": "Locations",
+      "blink": "Blink Test",
+      "about": "About Us",
+      "science": "Our Science",
+      "sustain": "Sustainability",
+      "faq": "FAQs",
+      "hub": "Wellness Hub",
+      "blog": "Blog",
+      "research": "Research",
+      "privacy": "Privacy",
+      "rights": "© 2026 The Mentholatum Company. All rights reserved."
+    },
+    "countries": {
+      "saudi": "Saudi Arabia",
+      "uae": "UAE",
+      "qatar": "Qatar",
+      "kuwait": "Kuwait",
+      "oman": "Oman",
+      "bahrain": "Bahrain",
+      "jordan": "Jordan",
+      "iraq": "Iraq",
+      "morocco": "Morocco",
+      "mauritius": "Mauritius",
+      "uaeFull": "United Arab Emirates"
+    },
+    "crumbs": {
+      "home": "Home",
+      "store": "Store",
+      "locations": "Locations"
+    },
+    "collection": {
+      "eyebrow": "Store",
+      "title": "All products",
+      "text": "Five trusted brands across muscle and joint care, eye care and skin care.",
+      "count": "{n} products",
+      "countOne": "1 product",
+      "all": "All products",
+      "viewAll": "View all",
+      "shopNow": "Shop now",
+      "empty": "No products in this collection yet.",
+      "kicker": {
+        "heat": "Warming relief",
+        "freeze": "Cooling relief",
+        "relief": "Targeted relief",
+        "rohto": "Japanese eye care",
+        "hada": "Japanese skin care"
+      },
+      "byNeed": "Find your solution"
+    },
+    "product": {
+      "details": "Product Details",
+      "returns": "Returns and Exchanges",
+      "seeAction": "See It In Action",
+      "love": "Why You'll Love It",
+      "areasEyebrow": "Where To Use",
+      "areas": "Suitable For These Areas",
+      "howEyebrow": "How To Use",
+      "how": "How It Works",
+      "reviews": "Customer Reviews",
+      "outOf": "{n} out of 5",
+      "writeReview": "Write A Review",
+      "noReviews": "No reviews yet. Be the first to share your experience.",
+      "faqEyebrow": "FAQ",
+      "faq": "Discover more in our FAQ",
+      "moreEyebrow": "Discover more",
+      "more": "Discover more {brand}",
+      "whereToBuy": "Where To Buy",
+      "shopNow": "Shop Now",
+      "zoom": "Zoom image",
+      "playVideo": "Play video",
+      "prevImage": "Previous image",
+      "nextImage": "Next image",
+      "image": "Image {n}",
+      "detailsSoon": "Full product details — ingredients, size and directions — will appear here from the dashboard.",
+      "returnsDefault": "You buy from our authorised retailers, so returns and exchanges follow the policy of the store you bought from.",
+      "addToCart": "Add to Cart"
+    },
+    "buy": {
+      "title": "Buy from your preferred retailer",
+      "buyX": "Buy {name}",
+      "available": "Available at {n} retailers",
+      "availableOne": "Available at 1 retailer",
+      "visit": "Visit Store",
+      "stores": "Find stores",
+      "redirect": "You'll be redirected to the retailer's website to complete your purchase.",
+      "none": "This product isn't listed online in {country} yet. You can find it at pharmacies across the country.",
+      "pharmacies": "Available in pharmacies",
+      "changeCountry": "Change country",
+      "seeAll": "See all retailers in {country}",
+      "pickTitle": "Where are you shopping from?",
+      "pickText": "Choose your country to see the pharmacies and online stores that sell Mentholatum near you.",
+      "basedOn": "Based on your location",
+      "continue": "Continue",
+      "orChoose": "or choose another country",
+      "search": "Search country",
+      "retailers": "{n} retailers",
+      "remember": "Remember my choice · you can change it anytime from the top menu",
+      "noMatch": "No country matches your search.",
+      "linkSoon": "The store link will be added from the dashboard."
+    },
+    "wtb": {
+      "eyebrow": "WHERE TO BUY",
+      "title": "Find Mentholatum near you",
+      "text": "Deep Heat, Deep Freeze, Deep Relief, Rohto and Hada Labo Tokyo are sold in 10 countries — at pharmacies, supermarkets and online stores. Pick a country to see exactly where.",
+      "textShort": "Sold in 10 countries at pharmacies, supermarkets and online stores.",
+      "shoppingFrom": "Shopping from",
+      "change": "Change",
+      "available": "Available",
+      "summary": "{r} retailers · {b} brands",
+      "summaryOne": "{r} retailers · 1 brand",
+      "brandsSold": "Brands sold here",
+      "all": "All",
+      "online": "Online",
+      "inStore": "In store",
+      "visit": "Visit",
+      "stores": "Stores",
+      "soon": "Coming soon",
+      "note": "Stock and prices are set by each retailer and may vary by store.",
+      "legend": "{c} countries · {r} retailers",
+      "tap": "Tap a country to see where to buy",
+      "allCountries": "All countries",
+      "allText": "Mentholatum is available in these markets. Choose one to see its retailers.",
+      "chooseCountry": "Choose a country",
+      "helpTitle": "Can't find a product near you?",
+      "helpText": "Tell us what you need and where you are — our team will point you to the nearest stockist.",
+      "contact": "Contact us",
+      "emptyFilter": "No retailers in this view.",
+      "type": {
+        "Online pharmacy": "Online pharmacy",
+        "Pharmacy": "Pharmacy",
+        "Quick delivery app": "Quick delivery app",
+        "Delivery app": "Delivery app",
+        "Marketplace": "Marketplace",
+        "Health & beauty": "Health & beauty",
+        "Hypermarket": "Hypermarket",
+        "Supermarket": "Supermarket",
+        "Beauty retailer": "Beauty retailer",
+        "Official online store": "Official online store",
+        "Amazon seller": "Amazon seller",
+        "App & website": "App & website",
+        "Parapharmacy": "Parapharmacy",
+        "Online shop": "Online shop"
+      },
+      "channel": {
+        "online": "Online",
+        "store": "In store",
+        "both": "Online & in store"
+      }
+    },
+    "review": {
+      "title": "Write a Review for {name}",
+      "rating": "Overall Rating",
+      "tap": "Tap a star to rate",
+      "your": "Your Review",
+      "placeholder": "Your comments",
+      "addVideo": "Add a video",
+      "addPhoto": "Add a photo",
+      "or": "Or",
+      "name": "Name",
+      "email": "Your email",
+      "job": "Job title",
+      "submit": "Submit review",
+      "sending": "Sending…",
+      "thanks": "Thank you! Your review was sent and will appear after approval.",
+      "error": "Something went wrong. Please try again.",
+      "close": "Close"
+    },
+    "search": {
+      "open": "Search",
+      "label": "Search products",
+      "placeholder": "Search for a product, e.g. Deep Heat Rub",
+      "go": "Search",
+      "popular": "Popular:",
+      "resultsFor": "Results for “{q}”",
+      "none": "No products match your search. Try another name."
+    },
+    "cart": {
+      "title": "Your Cart",
+      "crumb": "Cart",
+      "close": "Close",
+      "note": "Buy from your preferred retailer: Nahdi, Al-Dawaa or Noon.",
+      "redirect": "You'll be redirected to the retailer's website to complete your purchase.",
+      "items": "Items",
+      "checkout": "Checkout with a retailer",
+      "checkoutShort": "Checkout",
+      "continue": "Continue shopping",
+      "viewCart": "View cart",
+      "remove": "Remove",
+      "added": "Added to cart",
+      "empty": "Your cart is empty.",
+      "browse": "Browse products",
+      "summary": "Order summary",
+      "nItems": "{n} items",
+      "yourItems": "your {n} items",
+      "less": "Decrease quantity",
+      "more": "Increase quantity",
+      "add": "Add to cart"
+    },
+    "pages": {
+      "aboutKicker": "About us",
+      "aboutCta": "Explore our products",
+      "since": "Since 1889",
+      "stats": [
+        [
+          "130+",
+          "years of family healthcare"
+        ],
+        [
+          "150+",
+          "countries"
+        ],
+        [
+          "5",
+          "manufacturing sites"
+        ]
+      ],
+      "historyKicker": "Our history",
+      "scienceKicker": "Our science",
+      "scienceTitle": "Innovation is at the heart of what we do",
+      "valuesKicker": "What guides us",
+      "contactKicker": "Get in touch",
+      "formTitle": "Send us a message",
+      "formLead": "Questions about a product, where to buy it or working with us — we read every message.",
+      "typePh": "Choose a type",
+      "types": [
+        "Product question",
+        "Where to buy",
+        "Feedback",
+        "Partnerships",
+        "Other"
+      ],
+      "sending": "Sending…",
+      "sendError": "We couldn't send your message right now. Please try again later.",
+      "required": "Please fill in this field.",
+      "badEmail": "Please enter a valid email address.",
+      "distributorsTitle": "Our distributors",
+      "distributorsLead": "Contact the distributor in your country directly.",
+      "phone": "Phone",
+      "email": "Email",
+      "faqKicker": "FAQ",
+      "faqTitle": "Frequently asked questions",
+      "faqs": [
+        [
+          "Where can I buy Mentholatum products?",
+          "Our products are sold in pharmacies and online stores across the region. Use the Locations page to see the retailers in your country."
+        ],
+        [
+          "Can I buy directly from this website?",
+          "No. You can save products to your cart and then check out with one of our authorised retailers."
+        ],
+        [
+          "Which product is right for me?",
+          "Use “Help me choose” on the home page, or the Rohto blink test for eye drops, to find a product that fits your needs."
+        ],
+        [
+          "How do I report a side effect?",
+          "Stop using the product and speak to a pharmacist or doctor. You can also tell us through the form on this page."
+        ]
+      ],
+      "blogKicker": "Wellness hub",
+      "blogTitle": "Read, learn, feel better",
+      "blogLead": "Practical guides on muscle and joint care, eye care and skincare from the Mentholatum team.",
+      "readMore": "Read article",
+      "back": "Back to all articles",
+      "related": "More articles",
+      "share": "Share",
+      "privacyKicker": "Legal",
+      "termsKicker": "Legal",
+      "updated": "Policy",
+      "contents": "On this page",
+      "envKicker": "Sustainability",
+      "envTitle": "Caring for people and the planet",
+      "envIntro": "Mentholatum has specialised in family healthcare for more than 130 years and our commitment to sustainability is at the heart of our culture. We understand that the choices we make today will impact the future of our planet for generations. That’s why we strive to reduce our environmental footprint year after year.",
+      "envSocialTitle": "Social",
+      "envSocial": [
+        "We work with local charities – the Scottish Association for Mental Health (SAMH) and Kilbryde Hospice – to help improve the lives of people in our community, giving our time as well as money raised through fund-raising events and company donations.",
+        "We designed and run “Mind Your Back”, a free national public health programme that helps people self-manage back pain every day.",
+        "We are mindful of human rights and nurture a culture of inclusivity, diversity and equality. We pay all staff the Scottish living wage as a minimum and are “Investors in People” Silver accredited."
+      ],
+      "envHealthTitle": "Health",
+      "envHealth": "As a healthcare company we are passionate about the health of our colleagues and our customers. Our campaigns help people gain the knowledge and confidence to look after their own health, and our wellbeing programmes have earned accreditation from “Healthy Working Lives”, a programme backed by the NHS."
+    }
+  }
+}

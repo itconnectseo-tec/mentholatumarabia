@@ -1,0 +1,405 @@
+{
+ "products": [
+  {
+   "id": 100,
+   "brand_id": 23,
+   "name": "Deep Heat Rub",
+   "slug": "deep-heat-rub",
+   "thumbnail": "/redesign/coll/p00.webp"
+  },
+  {
+   "id": 101,
+   "brand_id": 23,
+   "name": "Deep Heat Max Strength",
+   "slug": "deep-heat-max-strength",
+   "thumbnail": "/redesign/coll/p01.webp"
+  },
+  {
+   "id": 102,
+   "brand_id": 23,
+   "name": "Deep Heat Muscle Massage Roll-on Lotion",
+   "slug": "deep-heat-muscle-massage-roll-on-lotion",
+   "thumbnail": "/redesign/coll/p02.webp"
+  },
+  {
+   "id": 103,
+   "brand_id": 23,
+   "name": "Deep Heat Pain Relief Back Patch",
+   "slug": "deep-heat-pain-relief-back-patch",
+   "thumbnail": "/redesign/coll/p03.webp"
+  },
+  {
+   "id": 104,
+   "brand_id": 23,
+   "name": "Deep Heat Pain Relief Spray",
+   "slug": "deep-heat-pain-relief-spray",
+   "thumbnail": "/redesign/coll/p04.webp"
+  },
+  {
+   "id": 105,
+   "brand_id": 23,
+   "name": "Deep Heat Pain Relief Heat Patch",
+   "slug": "deep-heat-pain-relief-heat-patch",
+   "thumbnail": "/redesign/coll/p05.webp"
+  },
+  {
+   "id": 106,
+   "brand_id": 23,
+   "name": "Deep Heat Warming Belt",
+   "slug": "deep-heat-warming-belt",
+   "thumbnail": "/redesign/coll/p06.webp"
+  },
+  {
+   "id": 107,
+   "brand_id": 24,
+   "name": "Deep Freeze Glide-on Gel",
+   "slug": "deep-freeze-glide-on-gel",
+   "thumbnail": "/redesign/coll/p07.webp"
+  },
+  {
+   "id": 108,
+   "brand_id": 24,
+   "name": "Deep Freeze Cold Patch",
+   "slug": "deep-freeze-cold-patch",
+   "thumbnail": "/redesign/coll/p08.webp"
+  },
+  {
+   "id": 109,
+   "brand_id": 24,
+   "name": "Deep Freeze Cold Gel",
+   "slug": "deep-freeze-cold-gel",
+   "thumbnail": "/redesign/coll/p09.webp"
+  },
+  {
+   "id": 110,
+   "brand_id": 24,
+   "name": "Deep Freeze Cold Spray",
+   "slug": "deep-freeze-cold-spray",
+   "thumbnail": "/redesign/coll/p10.webp"
+  },
+  {
+   "id": 111,
+   "brand_id": 25,
+   "name": "Deep Relief Actiflex Patch",
+   "slug": "deep-relief-actiflex-patch",
+   "thumbnail": "/redesign/coll/p11.webp"
+  },
+  {
+   "id": 112,
+   "brand_id": 25,
+   "name": "Deep Relief Anti-Inflammatory Gel",
+   "slug": "deep-relief-anti-inflammatory-gel",
+   "thumbnail": "/redesign/coll/p12.webp"
+  },
+  {
+   "id": 113,
+   "brand_id": 26,
+   "name": "Gentle Hydrating Cleanser",
+   "slug": "gentle-hydrating-cleanser",
+   "thumbnail": "/redesign/coll/p13.webp"
+  },
+  {
+   "id": 114,
+   "brand_id": 26,
+   "name": "Moisturizing Sheet Mask",
+   "slug": "moisturizing-sheet-mask",
+   "thumbnail": "/redesign/coll/p14.webp"
+  },
+  {
+   "id": 115,
+   "brand_id": 26,
+   "name": "Intense Hydrating Skin-Plumping Gel",
+   "slug": "intense-hydrating-skin-plumping-gel",
+   "thumbnail": "/redesign/coll/p15.webp"
+  },
+  {
+   "id": 116,
+   "brand_id": 26,
+   "name": "Lotion No.1 Super Hydrator",
+   "slug": "lotion-no-1-super-hydrator",
+   "thumbnail": "/redesign/coll/p16.webp"
+  },
+  {
+   "id": 117,
+   "brand_id": 26,
+   "name": "Anti-Aging Wrinkle Reducer Day Cream",
+   "slug": "anti-aging-wrinkle-reducer-day-cream",
+   "thumbnail": "/redesign/coll/p17.webp"
+  },
+  {
+   "id": 118,
+   "brand_id": 26,
+   "name": "Special Repair Treatment Night Cream",
+   "slug": "special-repair-treatment-night-cream",
+   "thumbnail": "/redesign/coll/p18.webp"
+  },
+  {
+   "id": 119,
+   "brand_id": 26,
+   "name": "Lotion Anti-Aging Super Hydrator",
+   "slug": "lotion-anti-aging-super-hydrator",
+   "thumbnail": "/redesign/coll/p19.webp"
+  },
+  {
+   "id": 120,
+   "brand_id": 26,
+   "name": "Anti-aging Facial Sheet Masks",
+   "slug": "anti-aging-facial-sheet-masks",
+   "thumbnail": "/redesign/coll/p20.webp"
+  },
+  {
+   "id": 121,
+   "brand_id": 26,
+   "name": "Deep Wrinkle Corrector Eye And Mouth Area Cream",
+   "slug": "deep-wrinkle-corrector-eye-and-mouth-area-cream",
+   "thumbnail": "/redesign/coll/p21.webp"
+  },
+  {
+   "id": 122,
+   "brand_id": 26,
+   "name": "Smoothing Anti-Fatigue Eye Cream",
+   "slug": "smoothing-anti-fatigue-eye-cream",
+   "thumbnail": "/redesign/coll/p22.webp"
+  },
+  {
+   "id": 123,
+   "brand_id": 26,
+   "name": "Ultra Firming Booster Cream-in-Milk",
+   "slug": "ultra-firming-booster-cream-in-milk",
+   "thumbnail": "/redesign/coll/p23.webp"
+  },
+  {
+   "id": 124,
+   "brand_id": 26,
+   "name": "Lotion Intense Super Deep Hydrator",
+   "slug": "lotion-intense-super-deep-hydrator",
+   "thumbnail": "/redesign/coll/p24.webp"
+  },
+  {
+   "id": 125,
+   "brand_id": 26,
+   "name": "Light Hydrator Sun Face Cream SPF 50+ - Matt Look",
+   "slug": "light-hydrator-sun-face-cream-spf-50-matt-look",
+   "thumbnail": "/redesign/coll/p25.webp"
+  },
+  {
+   "id": 126,
+   "brand_id": 26,
+   "name": "Super Moisturizer Sun Lotion SPF 50+ - Fast Absorbing",
+   "slug": "super-moisturizer-sun-lotion-spf-50-fast-absorbing",
+   "thumbnail": "/redesign/coll/p26.webp"
+  },
+  {
+   "id": 127,
+   "brand_id": 26,
+   "name": "Absolute Smoothing & Moisturizing Cream (D & N)",
+   "slug": "absolute-smoothing-moisturizing-cream-d-n",
+   "thumbnail": "/redesign/coll/p27.webp"
+  },
+  {
+   "id": 128,
+   "brand_id": 26,
+   "name": "Express Glow & Anti Stress Jelly Sheet Mask",
+   "slug": "express-glow-anti-stress-jelly-sheet-mask",
+   "thumbnail": "/redesign/coll/p28.webp"
+  },
+  {
+   "id": 129,
+   "brand_id": 26,
+   "name": "Extreme Skin Regenerator Super Cream (N)",
+   "slug": "extreme-skin-regenerator-super-cream-n",
+   "thumbnail": "/redesign/coll/p29.webp"
+  },
+  {
+   "id": 130,
+   "brand_id": 27,
+   "name": "Rohto Cool",
+   "slug": "rohto-cool",
+   "thumbnail": "/redesign/coll/p30.webp"
+  },
+  {
+   "id": 131,
+   "brand_id": 27,
+   "name": "Rohto Aqua",
+   "slug": "rohto-aqua",
+   "thumbnail": "/redesign/coll/p31.webp"
+  },
+  {
+   "id": 132,
+   "brand_id": 27,
+   "name": "Rohto Dry Aid",
+   "slug": "rohto-dry-aid",
+   "thumbnail": "/redesign/coll/p32.webp"
+  }
+ ],
+ "detail": {
+  "deep-freeze-cold-patch": {
+   "product": {
+    "id": 108,
+    "brand_id": 24,
+    "brand": {
+     "id": 24,
+     "name": "Deep Freeze"
+    },
+    "name": "Fast Cooling Relief",
+    "slug": "deep-freeze-cold-patch",
+    "thumbnail": "/redesign/coll/p08.webp",
+    "images": [
+     "/redesign/product/slide1.webp",
+     "/redesign/product/slide2.webp",
+     "/redesign/coll/p08.webp",
+     "/redesign/product/slide2.webp",
+     "/redesign/product/slide1.webp"
+    ],
+    "short_description": "Innovative cooling patch that delivers fast, targeted comfort for tired muscles and joints.",
+    "details": "<p>Product details are managed from the dashboard.</p>",
+    "returns_and_exchanges": "<p>Returns and exchanges are handled by the retailer you buy from.</p>",
+    "features": [
+     {
+      "title": "Fast Cooling Relief",
+      "icon": "/redesign/product/f-snow.svg"
+     },
+     {
+      "title": "Easy To Apply",
+      "icon": "/redesign/product/f-bandage.svg"
+     },
+     {
+      "title": "Up to 3H Comfort",
+      "icon": "/redesign/product/f-clock.svg"
+     },
+     {
+      "title": "Targeted Relief",
+      "icon": "/redesign/product/f-target.svg"
+     },
+     {
+      "title": "Drug-Free",
+      "icon": "/redesign/product/f-pill.svg"
+     },
+     {
+      "title": "Muscle & Joint Care",
+      "icon": "/redesign/product/f-bone.svg"
+     }
+    ],
+    "videos": [
+     {
+      "thumbnail": "/redesign/product/vid1.webp"
+     },
+     {
+      "thumbnail": "/redesign/product/vid2.webp"
+     },
+     {
+      "thumbnail": "/redesign/product/vid1.webp"
+     },
+     {
+      "thumbnail": "/redesign/product/vid2.webp"
+     },
+     {
+      "thumbnail": "/redesign/product/vid1.webp"
+     }
+    ],
+    "benefits": {
+     "background_image": "/redesign/product/love-bg.webp",
+     "items": [
+      {
+       "icon": "/redesign/product/w-alarm.svg",
+       "title": "Long-Lasting Cooling",
+       "description": "Provides a refreshing cooling sensation that lasts for up to 3 hours."
+      },
+      {
+       "icon": "/redesign/product/w-snow.svg",
+       "title": "Ice-Like Relief",
+       "description": "Delivers convenient cooling comfort without the hassle of ice packs."
+      },
+      {
+       "icon": "/redesign/product/w-bandage.svg",
+       "title": "Comfortable Fit",
+       "description": "Flexible adhesive design stays securely where you need it most."
+      },
+      {
+       "icon": "/redesign/product/w-shield.svg",
+       "title": "Drug-Free Solution",
+       "description": "A simple, non-medicated option for everyday comfort and recovery."
+      }
+     ]
+    },
+    "suitable_areas": [
+     {
+      "title": "Back",
+      "image": "/redesign/product/area1.webp"
+     },
+     {
+      "title": "Neck & Shoulders",
+      "image": "/redesign/product/area2.webp"
+     },
+     {
+      "title": "Legs",
+      "image": "/redesign/product/area3.webp"
+     },
+     {
+      "title": "Feet",
+      "image": "/redesign/product/area4.webp"
+     }
+    ],
+    "suitable_areas_note": "Provides targeted cooling comfort for these commonly affected areas.",
+    "how_it_works": [
+     {
+      "step": 1,
+      "image": "/redesign/product/step1.webp",
+      "description": "Apply the patch to clean, dry skin."
+     },
+     {
+      "step": 2,
+      "image": "/redesign/product/step2.webp",
+      "description": "The cooling sensation begins within minutes."
+     },
+     {
+      "step": 3,
+      "image": "/redesign/product/step3.webp",
+      "description": "Enjoy continuous comfort for up to 3 hours."
+     },
+     {
+      "step": 4,
+      "image": "/redesign/product/step4.webp",
+      "description": "Remove the patch after use."
+     }
+    ],
+    "reviews": [
+     {
+      "id": 1,
+      "rating": 5,
+      "comment": "Rohto Dry Aid changed my daily comfort at the screen.",
+      "user_name": "Hana K.",
+      "user_job_title": "Hada Labo regular"
+     },
+     {
+      "id": 2,
+      "rating": 4,
+      "comment": "Rohto Dry Aid changed my daily comfort at the screen.",
+      "user_name": "Hana K.",
+      "user_job_title": "Hada Labo regular"
+     }
+    ],
+    "faq_image": "/redesign/product/faq-img.webp",
+    "countries": []
+   },
+   "faqs": [
+    {
+     "question": "How long does the patch last?",
+     "answer": "<p>The answer is added from the dashboard.</p>"
+    },
+    {
+     "question": "Can it be used with medication?",
+     "answer": "<p>The answer is added from the dashboard.</p>"
+    },
+    {
+     "question": "Can it be used after exercise?",
+     "answer": "<p>The answer is added from the dashboard.</p>"
+    },
+    {
+     "question": "Can the patch be reused?",
+     "answer": "<p>The answer is added from the dashboard.</p>"
+    }
+   ]
+  }
+ }
+}

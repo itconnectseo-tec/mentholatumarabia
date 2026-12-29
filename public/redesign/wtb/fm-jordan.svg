@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Flag / Jordan">
+<g clip-path="url(#clip0_0_577)">
+<path id="Vector" d="M22 0H0V7.33333H22V0Z" fill="black"/>
+<path id="Vector_2" d="M22 7.33333H0V14.6667H22V7.33333Z" fill="white"/>
+<path id="Vector_3" d="M22 14.6667H0V22H22V14.6667Z" fill="#007A3D"/>
+<path id="Vector_4" d="M0 0L12.375 11L0 22V0Z" fill="#CE1126"/>
+<path id="Vector_5" d="M3.89583 9.25833L4.235 10.2987L5.25708 9.91375L4.65667 10.8258L5.59167 11.3896L4.50542 11.4858L4.65208 12.5675L3.89583 11.7792L3.13958 12.5675L3.28625 11.4858L2.2 11.3896L3.135 10.8258L2.53458 9.91375L3.55667 10.2987L3.89583 9.25833Z" fill="white"/>
+</g>
+<rect x="0.5" y="0.5" width="21" height="21" rx="10.5" stroke="black" stroke-opacity="0.08"/>
+</g>
+<defs>
+<clipPath id="clip0_0_577">
+<rect width="22" height="22" rx="11" fill="white"/>
+</clipPath>
+</defs>
+</svg>
