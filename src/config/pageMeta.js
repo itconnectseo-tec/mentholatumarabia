@@ -6,9 +6,9 @@ export const PAGE_META = {
         "Discover Mentholatum Arabia's trusted personal care and healthcare products, including eye care, skincare, and pain relief solutions for everyday wellness.",
     },
     ar: {
-      title: "شركة منتوالتم | حلول الرعاية الصحية والشخصية",
+      title: "شركة منثولاتوم | حلول الرعاية الصحية والشخصية",
       description:
-        "تعرف علي منتجات منتوالتم للعناية الشخصية والصحية، بما في ذلك العناية بالعين والبشرة وتخفيف الألم، مع حلول تناسب احتياجات الأسرة.",
+        "تعرف علي منتجات منثولاتوم للعناية الشخصية والصحية، بما في ذلك العناية بالعين والبشرة وتخفيف الألم، مع حلول تناسب احتياجات الأسرة.",
     },
   },
   about: {
@@ -30,9 +30,9 @@ export const PAGE_META = {
         "Explore the Mentholatum Arabia Blog for expert articles on health, wellness, skincare, eye care, and personal care to support a healthier lifestyle.",
     },
     ar: {
-      title: "مدونة منتوالتم",
+      title: "مدونة منثولاتوم",
       description:
-        "تعرف علي مدونة منتوالتم العربية واطلع على مقالات ونصائح حول الصحة والعناية الشخصية والبشرة.",
+        "تعرف علي مدونة منثولاتوم العربية واطلع على مقالات ونصائح حول الصحة والعناية الشخصية والبشرة.",
     },
   },
   brands: {
