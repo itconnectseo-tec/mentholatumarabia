@@ -299,27 +299,24 @@ function Reviews({ reviews, onWrite }) {
     <section className="py-16 lg:py-[100px]">
       <div className="rd-container flex flex-col items-center">
         <h2 className="text-center text-[30px] font-medium capitalize text-rd-ink lg:text-[48px]">{t("rd.product.reviews")}</h2>
-        {total > 0 ? (
-          <>
-            <div className="mt-8 flex items-center gap-2">
-              <Stars value={avg} size={18} />
-              <span className="text-[18px] text-rd-ink">{fmt(t("rd.product.outOf"), { n: avg.toFixed(2) })}</span>
-            </div>
-            <ul className="mt-4 flex flex-col gap-2.5">
-              {rows.map((r) => (
-                <li key={r.st} className="flex items-center gap-2.5 pt-2">
-                  <Stars value={r.st} size={14} />
-                  <span className="relative h-2 w-[160px] overflow-hidden rounded-full bg-[#d9d9d9] sm:w-[200px]">
-                    <span className="absolute inset-y-0 start-0 rounded-full bg-[#ff7221]" style={{ width: `${r.pct}%`, opacity: r.st === 5 ? 1 : 0.85 }} />
-                  </span>
-                  <span className="w-5 text-[18px] text-rd-ink">{r.c}</span>
-                </li>
-              ))}
-            </ul>
-          </>
-        ) : (
-          <p className="mt-6 text-center text-[16px] text-rd-muted">{t("rd.product.noReviews")}</p>
-        )}
+        {/* Same layout as the design with or without reviews: the summary and
+            star bars always show; with none yet they read 0 and invite the first. */}
+        <div className="mt-8 flex items-center gap-2">
+          <Stars value={avg} size={18} />
+          <span className="text-[18px] text-rd-ink">{fmt(t("rd.product.outOf"), { n: avg.toFixed(2) })}</span>
+        </div>
+        <ul className="mt-4 flex flex-col gap-2.5">
+          {rows.map((r) => (
+            <li key={r.st} className="flex items-center gap-2.5 pt-2">
+              <Stars value={r.st} size={14} />
+              <span className="relative h-2 w-[160px] overflow-hidden rounded-full bg-[#d9d9d9] sm:w-[200px]">
+                <span className="absolute inset-y-0 start-0 rounded-full bg-[#ff7221]" style={{ width: `${r.pct}%`, opacity: r.st === 5 ? 1 : 0.85 }} />
+              </span>
+              <span className="w-5 text-[18px] text-rd-ink">{r.c}</span>
+            </li>
+          ))}
+        </ul>
+        {total === 0 && <p className="mt-5 text-center text-[15px] text-rd-muted">{t("rd.product.noReviews")}</p>}
         <button type="button" onClick={onWrite} className="mt-4 h-12 rounded-full border-[1.5px] border-rd-ink px-9 text-[16px] text-rd-ink transition-colors hover:bg-rd-ink hover:text-white">
           {t("rd.product.writeReview")}
         </button>
