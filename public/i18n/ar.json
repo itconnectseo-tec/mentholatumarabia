@@ -1582,7 +1582,9 @@
         "Amazon seller": "بائع على أمازون",
         "App & website": "تطبيق وموقع",
         "Parapharmacy": "بارافارمسي",
-        "Online shop": "متجر إلكتروني"
+        "Online shop": "متجر إلكتروني",
+        "Clinic": "عيادة",
+        "Department store": "متجر متعدد الأقسام"
       },
       "channel": {
         "online": "أونلاين",

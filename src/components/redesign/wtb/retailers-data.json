@@ -1,0 +1,2209 @@
+{
+ "countries": [
+  {
+   "code": "ksa",
+   "name": "Saudi Arabia",
+   "nameAr": "السعودية",
+   "brands": [
+    "heat",
+    "freeze",
+    "rohto",
+    "hada"
+   ],
+   "retailers": [
+    {
+     "name": "Nahdi Online Pharmacy",
+     "type": "Online pharmacy",
+     "channel": "online",
+     "url": "https://www.nahdionline.com/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat"
+     ],
+     "soonBrands": [
+      "rohto"
+     ],
+     "logo": "nahdi"
+    },
+    {
+     "name": "Al-Dawaa Pharmacy",
+     "type": "Online pharmacy",
+     "channel": "online",
+     "url": "https://www.al-dawaa.com/",
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ],
+     "logo": "aldawaa"
+    },
+    {
+     "name": "Noon Minutes",
+     "type": "Quick delivery app",
+     "channel": "online",
+     "url": "https://www.noon.com/saudi-en/",
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ],
+     "logo": "noon"
+    },
+    {
+     "name": "Lemon Pharmacy",
+     "type": "Online pharmacy",
+     "channel": "online",
+     "url": "https://lemon.sa/",
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "United Pharmacy",
+     "type": "Online pharmacy",
+     "channel": "online",
+     "url": "https://unitedpharmacy.sa/",
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Watsons",
+     "type": "Health & beauty",
+     "channel": "both",
+     "url": "https://www.watsons.sa/",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Ghaya Pharmacy",
+     "type": "Online pharmacy",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Orange Pharmacy",
+     "type": "Online pharmacy",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Whites Pharmacy",
+     "type": "Online pharmacy",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Zahret Elroda Pharmacy",
+     "type": "Online pharmacy",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Dr Nutrition",
+     "type": "Health & beauty",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Centrepoint (Lifestyle)",
+     "type": "Department store",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Noon",
+     "type": "Marketplace",
+     "channel": "online",
+     "url": null,
+     "brands": [],
+     "soonBrands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ],
+     "soon": true,
+     "logo": "noon"
+    },
+    {
+     "name": "Amazon",
+     "type": "Marketplace",
+     "channel": "online",
+     "url": null,
+     "brands": [],
+     "soonBrands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ],
+     "soon": true
+    },
+    {
+     "name": "HungerStation",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": null,
+     "brands": [],
+     "soonBrands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ],
+     "soon": true
+    },
+    {
+     "name": "Keeta",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": null,
+     "brands": [],
+     "soonBrands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ],
+     "soon": true
+    },
+    {
+     "name": "Ninja",
+     "type": "Quick delivery app",
+     "channel": "online",
+     "url": null,
+     "brands": [],
+     "soonBrands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ],
+     "soon": true
+    }
+   ]
+  },
+  {
+   "code": "uae",
+   "name": "UAE",
+   "fullName": "United Arab Emirates",
+   "nameAr": "الإمارات",
+   "brands": [
+    "heat",
+    "freeze",
+    "relief",
+    "rohto",
+    "hada"
+   ],
+   "retailers": [
+    {
+     "name": "Nahdi",
+     "type": "Online pharmacy",
+     "channel": "both",
+     "url": "https://www.nahdionline.com/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat",
+      "relief",
+      "rohto"
+     ],
+     "logo": "nahdi"
+    },
+    {
+     "name": "Aster Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://www.myaster.com/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat",
+      "relief"
+     ]
+    },
+    {
+     "name": "Life Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://www.lifepharmacy.com/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat"
+     ]
+    },
+    {
+     "name": "Bin Sina Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://www.binsina.ae/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Noon",
+     "type": "Marketplace",
+     "channel": "online",
+     "url": "https://www.noon.com/uae-en/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat"
+     ],
+     "logo": "noon"
+    },
+    {
+     "name": "Amazon",
+     "type": "Marketplace",
+     "channel": "online",
+     "url": "https://www.amazon.ae/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat"
+     ]
+    },
+    {
+     "name": "X-Beauty",
+     "type": "Beauty retailer",
+     "channel": "both",
+     "url": "https://xbeauty.me/",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Medilife Pharmacy",
+     "type": "Online pharmacy",
+     "channel": "both",
+     "url": "https://medilifeonlinepharmacy.com/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "MEDX Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://www.medxpharmacy.com/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "800 Pharmacy",
+     "type": "Online pharmacy",
+     "channel": "both",
+     "url": "https://www.800pharmacy.ae/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Nextdoor Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://mynextdoorpharmacy.com/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Saha Jamal Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://sahajamal.com/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat"
+     ]
+    },
+    {
+     "name": "BMG Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://bmgpharmacy.com/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Makkah Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://makkahpharmacy.ae/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat"
+     ]
+    },
+    {
+     "name": "Ahalia Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://ahaliagroup.com/ahalia-pharmacies/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Al Ain Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://alainpharmacy.ae/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat"
+     ]
+    },
+    {
+     "name": "Mumzworld",
+     "type": "Marketplace",
+     "channel": "online",
+     "url": "https://www.mumzworld.com/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat"
+     ]
+    },
+    {
+     "name": "FirstCry",
+     "type": "Marketplace",
+     "channel": "online",
+     "url": "https://www.firstcry.ae/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat"
+     ]
+    },
+    {
+     "name": "Storeus",
+     "type": "Marketplace",
+     "channel": "online",
+     "url": "https://storeus.com/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Babystore",
+     "type": "Marketplace",
+     "channel": "online",
+     "url": "https://babystore.ae/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Careem",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": "https://www.careem.com/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Qtech",
+     "type": "Amazon seller",
+     "channel": "online",
+     "url": "https://www.amazon.ae/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Carrefour",
+     "type": "Hypermarket",
+     "channel": "online",
+     "url": "https://www.carrefouruae.com/",
+     "brands": [
+      "freeze",
+      "hada",
+      "heat",
+      "relief",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Hada Labo Tokyo Arabia",
+     "type": "Official online store",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Valens Beauty",
+     "type": "Beauty retailer",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Watsons",
+     "type": "Health & beauty",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "InstaShop",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Talabat",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "DOCIB Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Axee Drug Store Ras Al Khaimah",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Family Care (Al Reayah Aeliyah)",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Arabain Health Care",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Bader Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Al Khawaneej",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Sinan Pharmacy RAK",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Land Mark AUH",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Golden Group of Pharmacies",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Apotec",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Boots",
+     "type": "Health & beauty",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Community Health Solutions (CHS)",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Chemist Warehouse",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Fine Care Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "MPC (Modern Pharmacy, IBO Medical Centre)",
+     "type": "Clinic",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Medicina",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Staywell (UNIMED) - American Hospital",
+     "type": "Clinic",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Prime Medical Group",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Dr Nutrition",
+     "type": "Health & beauty",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Emarat",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Faces Group",
+     "type": "Beauty retailer",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Gold Apple",
+     "type": "Beauty retailer",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Brands For Less",
+     "type": "Marketplace",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Nysaa",
+     "type": "Beauty retailer",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Smile Care",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "CosmoSurge FUJ.",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Fine Care Clinic",
+     "type": "Clinic",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Al Moosa Clinic",
+     "type": "Clinic",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "qatar",
+   "name": "Qatar",
+   "nameAr": "قطر",
+   "brands": [
+    "heat",
+    "freeze",
+    "relief",
+    "rohto",
+    "hada"
+   ],
+   "retailers": [
+    {
+     "name": "Al Razi Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://www.alrazipharmacy.qa/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Al Razi on Snoonu",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": "https://snoonu.com/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Al Razi on Talabat",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": "https://www.talabat.com/qatar",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Kulud Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://kuludonline.com/",
+     "brands": [
+      "hada",
+      "heat",
+      "relief",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Carrefour",
+     "type": "Hypermarket",
+     "channel": "both",
+     "url": "https://www.carrefourqatar.com/",
+     "brands": [
+      "heat"
+     ]
+    },
+    {
+     "name": "Noon",
+     "type": "Marketplace",
+     "channel": "online",
+     "url": "https://www.noon.com/",
+     "brands": [
+      "heat"
+     ],
+     "logo": "noon"
+    },
+    {
+     "name": "Gulf Technical on Talabat",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": "https://www.talabat.com/qatar",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Al Kawather Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://www.talabat.com/",
+     "brands": [
+      "heat"
+     ]
+    },
+    {
+     "name": "Care n Cure Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://www.carencurepharmacy.com/",
+     "brands": [
+      "heat"
+     ]
+    },
+    {
+     "name": "Family Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://onlinefamilypharmacy.com/",
+     "brands": [
+      "heat"
+     ]
+    },
+    {
+     "name": "PharmaCare",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://pharmacareonline.qa/",
+     "brands": [
+      "heat"
+     ]
+    },
+    {
+     "name": "Raf Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://rafpharmacy.com/",
+     "brands": [
+      "heat"
+     ]
+    },
+    {
+     "name": "Sunlife Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://sunlife.qa/",
+     "brands": [
+      "heat"
+     ]
+    },
+    {
+     "name": "Truthcare Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://www.truthcarepharmacy.com/",
+     "brands": [
+      "heat"
+     ]
+    },
+    {
+     "name": "Wellcare Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://www.wellcareonline.com/",
+     "brands": [
+      "heat"
+     ]
+    },
+    {
+     "name": "Relief Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": null,
+     "brands": [
+      "heat"
+     ]
+    },
+    {
+     "name": "Snoonu",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Watsons",
+     "type": "Health & beauty",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "X-Beauty",
+     "type": "Beauty retailer",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Gold Apple",
+     "type": "Beauty retailer",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "kuwait",
+   "name": "Kuwait",
+   "nameAr": "الكويت",
+   "brands": [
+    "heat",
+    "freeze",
+    "relief",
+    "rohto"
+   ],
+   "retailers": [
+    {
+     "name": "Lulu Hypermarket",
+     "type": "Hypermarket",
+     "channel": "both",
+     "url": "https://www.luluhypermarket.com/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Avicen Pharmacy",
+     "type": "Online pharmacy",
+     "channel": "online",
+     "url": "https://www.avicenonline.com/",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Al Hajery Pharmacy",
+     "type": "Pharmacy",
+     "channel": "both",
+     "url": "https://alhajeryplus.com/",
+     "brands": [
+      "relief",
+      "rohto"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "oman",
+   "name": "Oman",
+   "nameAr": "عُمان",
+   "brands": [
+    "heat",
+    "freeze",
+    "hada"
+   ],
+   "retailers": [
+    {
+     "name": "Muscat Pharmacy on Talabat",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": "https://www.talabat.com/oman",
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Taiba Pharmacy on Talabat",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": "https://www.talabat.com/oman",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Bin Sina on Talabat",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": "https://www.talabat.com/oman/bin-sina-modern-pharmacy-galleria-mall-oman",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Taiba Healthcare",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Muscat Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Bin Sina",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Scientific",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Al Naimi Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Vagus Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Medicine World Pharmacy LLC",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Carre Pharmacy-Salalah",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Premium Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Smart Pharmacy -Salalah",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Pharmalina Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Anjaad Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Dina Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Hayak Pharmay",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Nauaa Mucat (Nova Pharmacy)",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Alitqan Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Cosmed Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Farah International Services LLC",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Ibn Hayyan Pharmacy - Salalah",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Addwaeilah Pharmacy-2",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Al Razi Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Sedera Pharmacy - Buraimi",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Health Pharmacy - Sohar",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Abu Bader Al Hosni - Liwa",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Global Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Sohar Pharmacy -Baraka",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Hor Al Ain Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Al Awafi Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Lulu Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Shams Al Zawi Ph",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Al Buraimi Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Amakan Sohar LLC(Saada Hospital)",
+     "type": "Clinic",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Specialised Fertility centre",
+     "type": "Clinic",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Rania Ghinim Clinic",
+     "type": "Clinic",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Al Shumoos Polyclinic",
+     "type": "Clinic",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Modern Al Salma clinic and Pharmacy",
+     "type": "Clinic",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Dorat Al Shifaa Clinic - Saham",
+     "type": "Clinic",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Yas Polyclinic - Buraimi",
+     "type": "Clinic",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Al jabri Pharcmy And Store",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Sahara Medical Stores",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Anmr Store",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "X-Beauty",
+     "type": "Beauty retailer",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "bahrain",
+   "name": "Bahrain",
+   "nameAr": "البحرين",
+   "brands": [
+    "heat",
+    "freeze",
+    "rohto",
+    "hada"
+   ],
+   "retailers": [
+    {
+     "name": "Talabat",
+     "type": "Delivery app",
+     "channel": "online",
+     "url": "https://www.talabat.com/bahrain",
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Ninja",
+     "type": "Quick delivery app",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Noon Minutes",
+     "type": "Quick delivery app",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ],
+     "logo": "noon"
+    },
+    {
+     "name": "Boots",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Ruyan Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Jaffar Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Lulu Hypermarket",
+     "type": "Hypermarket",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Hypermax",
+     "type": "Hypermarket",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Ramez",
+     "type": "Hypermarket",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Nesto",
+     "type": "Supermarket",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Al Helli",
+     "type": "Supermarket",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Ansar Gallery",
+     "type": "Supermarket",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "rohto"
+     ]
+    },
+    {
+     "name": "Watsons",
+     "type": "Health & beauty",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "jordan",
+   "name": "Jordan",
+   "nameAr": "الأردن",
+   "brands": [
+    "heat",
+    "freeze",
+    "relief",
+    "rohto",
+    "hada"
+   ],
+   "retailers": [
+    {
+     "name": "hadalabotokyo.jo",
+     "type": "Official online store",
+     "channel": "online",
+     "url": "https://hadalabotokyo.jo/",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Dumyah",
+     "type": "Marketplace",
+     "channel": "online",
+     "url": "https://www.dumyah.com/",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Global Health Pharmacy",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat",
+      "relief",
+      "rohto"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "iraq",
+   "name": "Iraq",
+   "nameAr": "العراق",
+   "brands": [
+    "hada"
+   ],
+   "retailers": [
+    {
+     "name": "Al Shaheera",
+     "type": "Beauty retailer",
+     "channel": "both",
+     "url": "https://www.alshaheera.com/",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Vanilla Cosmetics",
+     "type": "Beauty retailer",
+     "channel": "both",
+     "url": "https://vanillacosmetics.com/",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Wonder Beauties",
+     "type": "App & website",
+     "channel": "online",
+     "url": "https://www.wonderbeauties.com/",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Feel22",
+     "type": "Beauty retailer",
+     "channel": "online",
+     "url": "https://www.feel22.com/",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Naay Iraq",
+     "type": "Beauty retailer",
+     "channel": "online",
+     "url": "https://www.naayiq.com/",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Miraaya",
+     "type": "Beauty retailer",
+     "channel": "online",
+     "url": "https://miraaya.com/en",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Miswag",
+     "type": "Marketplace",
+     "channel": "online",
+     "url": "https://miswag.com/",
+     "brands": [
+      "hada"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "morocco",
+   "name": "Morocco",
+   "nameAr": "المغرب",
+   "brands": [
+    "heat",
+    "freeze",
+    "hada"
+   ],
+   "retailers": [
+    {
+     "name": "Beauty Market",
+     "type": "Beauty retailer",
+     "channel": "both",
+     "url": "https://beautymarket.ma/",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Univers Paradiscount",
+     "type": "Parapharmacy",
+     "channel": "both",
+     "url": "https://universparadiscount.ma/",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Pharmacies nationwide",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "freeze",
+      "heat"
+     ]
+    },
+    {
+     "name": "Parapharmacies & beauty shops",
+     "type": "Beauty retailer",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "mauritius",
+   "name": "Mauritius",
+   "nameAr": "موريشيوس",
+   "brands": [
+    "hada"
+   ],
+   "retailers": [
+    {
+     "name": "The ShopWorks",
+     "type": "Beauty retailer",
+     "channel": "online",
+     "url": "https://theshopworks.mu/",
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Glowtime",
+     "type": "Beauty retailer",
+     "channel": "online",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Livewell Pharmacies",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    },
+    {
+     "name": "Retail & pharmacy network",
+     "type": "Pharmacy",
+     "channel": "store",
+     "url": null,
+     "brands": [
+      "hada"
+     ]
+    }
+   ]
+  }
+ ],
+ "links": {
+  "ksa": {
+   "deep-heat-pain-relief-back-patch": [
+    {
+     "retailer": "Noon Minutes",
+     "url": "https://minutes.noon.com/en-sa/now-product/ZE89AFBD2D45A5C6E52A2Z-1"
+    }
+   ],
+   "deep-heat-pain-relief-heat-patch": [
+    {
+     "retailer": "Noon Minutes",
+     "url": "https://minutes.noon.com/saudi-en/now-product/Z20362B1DAAB74BF87518Z-1/"
+    }
+   ],
+   "deep-heat-rub": [
+    {
+     "retailer": "Noon Minutes",
+     "url": "https://minutes.noon.com/en-sa/now-product/Z9D7CDABFAD5B4871FA6DZ-1"
+    }
+   ],
+   "deep-freeze-cold-patch": [
+    {
+     "retailer": "Noon Minutes",
+     "url": "https://minutes.noon.com/saudi-en/now-product/Z48EC41A43632A76442E7Z-1/"
+    }
+   ],
+   "rohto-aqua": [
+    {
+     "retailer": "Noon Minutes",
+     "url": "https://minutes.noon.com/saudi-en/now-product/ZBE2A998F9D4F5BC04EB2Z-1/"
+    }
+   ],
+   "rohto-cool": [
+    {
+     "retailer": "Noon Minutes",
+     "url": "https://minutes.noon.com/saudi-en/now-product/ZD6A4CE93D6C6970BE645Z-1/"
+    }
+   ],
+   "rohto-dry-aid": [
+    {
+     "retailer": "Noon Minutes",
+     "url": "https://minutes.noon.com/saudi-en/now-product/Z1EA47E52E738D1380FB1Z-1/"
+    }
+   ],
+   "anti-aging-facial-sheet-masks": [
+    {
+     "retailer": "Watsons",
+     "url": "https://www.watsons.sa/products/hada-labo-tokyo-anti-aging-facial-sheet-mask"
+    }
+   ],
+   "extreme-skin-regenerator-super-cream-n": [
+    {
+     "retailer": "Watsons",
+     "url": "https://www.watsons.sa/products/hada-labo-tokyo-hada-labo-tokyo-premium-night-cream-50ml"
+    }
+   ],
+   "lotion-anti-aging-super-hydrator": [
+    {
+     "retailer": "Watsons",
+     "url": "https://www.watsons.sa/products/hada-labo-tokyo-anti-ageing-super-hydrator-lotion-face-cream-150ml"
+    }
+   ],
+   "lotion-intense-super-deep-hydrator": [
+    {
+     "retailer": "Watsons",
+     "url": "https://www.watsons.sa/products/hada-labo-tokyo-hada-labo-tokyo-premium-lotion-150ml"
+    }
+   ],
+   "smoothing-anti-fatigue-eye-cream": [
+    {
+     "retailer": "Watsons",
+     "url": "https://www.watsons.sa/products/hada-labo-tokyo-smoothing-anti-fatigue-eye-cream-15ml"
+    }
+   ],
+   "ultra-firming-booster-cream-in-milk": [
+    {
+     "retailer": "Watsons",
+     "url": "https://www.watsons.sa/products/hada-labo-tokyo-hada-labo-tokyo-premium-day-cream-50ml"
+    }
+   ]
+  },
+  "uae": {
+   "rohto-aqua": [
+    {
+     "retailer": "Nahdi",
+     "url": "https://www.nahdionline.com/en-ae/rohto-instant-relief-for-tired-eyes-13-ml/pdp/102608041"
+    }
+   ],
+   "rohto-cool": [
+    {
+     "retailer": "Nahdi",
+     "url": "https://www.nahdionline.com/en-ae/rohto-cooling-relief-for-dry-eyes-13-ml/pdp/102608068"
+    }
+   ],
+   "rohto-dry-aid": [
+    {
+     "retailer": "Nahdi",
+     "url": "https://www.nahdionline.com/en-ae/rohto-eye-drops-10-ml/pdp/102608050"
+    }
+   ],
+   "deep-relief-anti-inflammatory-gel": [
+    {
+     "retailer": "Nahdi",
+     "url": "https://www.nahdionline.com/en-ae/deep-relief-gel-50-gm/pdp/101536461"
+    }
+   ],
+   "absolute-smoothing-moisturizing-cream-d-n": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-absolute-smoothing-moisturizing-cream-50ml"
+    }
+   ],
+   "anti-aging-facial-sheet-masks": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-anti-aging-facial-sheet-mask-1pc"
+    }
+   ],
+   "anti-aging-wrinkle-reducer-day-cream": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-anti-aging-wrinkle-reducer-day-cream-50ml"
+    }
+   ],
+   "deep-wrinkle-corrector-eye-and-mouth-area-cream": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-deep-wrinkle-corrector-eye-mouth-area-cream-15ml"
+    }
+   ],
+   "express-glow-anti-stress-jelly-sheet-mask": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-express-glow-anti-stress-jelly-sheet-mask-1pc"
+    }
+   ],
+   "extreme-skin-regenerator-super-cream-n": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-extreme-skin-regenerator-super-cream-50ml"
+    }
+   ],
+   "gentle-hydrating-cleanser": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-gentle-hydrating-cleanser-150ml"
+    }
+   ],
+   "intense-hydrating-skin-plumping-gel": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-intense-hydrating-skin-plumping-gel-50ml"
+    }
+   ],
+   "light-hydrator-sun-face-cream-spf-50-matt-look": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-light-hydrator-sun-face-cream-spf50-matt-look-50ml"
+    }
+   ],
+   "lotion-anti-aging-super-hydrator": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-lotion-anti-aging-super-hydrator-150ml"
+    }
+   ],
+   "lotion-intense-super-deep-hydrator": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-lotion-intense-super-deep-hydrator-150ml"
+    }
+   ],
+   "lotion-no1-super-hydrator": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-lotion-no-1-super-hydrator-150ml"
+    }
+   ],
+   "moisturizing-sheet-mask": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-moisturizing-facial-sheet-mask-1pc"
+    }
+   ],
+   "smoothing-anti-fatigue-eye-cream": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-smoothing-anti-fatigue-eye-cream-15ml"
+    }
+   ],
+   "special-repair-treatment-night-cream": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-special-repair-treatment-night-cream-50ml"
+    }
+   ],
+   "super-moisturizer-sun-lotion-spf-50-fast-absorbing": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-super-moisturizing-sun-lotion-spf50-fast-absorbing-200ml"
+    }
+   ],
+   "ultra-firming-booster-cream-in-milk": [
+    {
+     "retailer": "X-Beauty",
+     "url": "https://xbeauty.me/products/hada-labo-tokyo-ultra-firming-booster-cream-in-milk-50ml"
+    }
+   ]
+  },
+  "qatar": {
+   "rohto-aqua": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/rohto-aqua-eye-drops-13ml"
+    }
+   ],
+   "rohto-cool": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/rohto-cool-eye-drops-13ml"
+    }
+   ],
+   "rohto-dry-aid": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/rohto-dry-aid-eye-drops-10ml"
+    }
+   ],
+   "deep-relief-anti-inflammatory-gel": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/deep-relief-dual-action-gel-100-gm"
+    }
+   ],
+   "deep-relief-actiflex-patch": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/deep-relief-acti-flex-patch-4s"
+    }
+   ],
+   "absolute-smoothing-moisturizing-cream-d-n": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-absolute-smoothing-moisturizing-cream-50ml"
+    }
+   ],
+   "anti-aging-facial-sheet-masks": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-anti-aging-facial-sheet-mask-1s-20-ml"
+    }
+   ],
+   "anti-aging-wrinkle-reducer-day-cream": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-anti-aging-wrinkle-reducer-day-cream-50-ml"
+    }
+   ],
+   "deep-wrinkle-corrector-eye-and-mouth-area-cream": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-deep-wrinkle-corrector-eye-mouth-area-cream-15-ml"
+    }
+   ],
+   "extreme-skin-regenerator-super-cream-n": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-premium-extreme-skin-regenerator-7xha-super-night-cream-50-ml"
+    }
+   ],
+   "gentle-hydrating-cleanser": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-gentle-hydrating-all-in-one-cleanser-150ml"
+    }
+   ],
+   "intense-hydrating-skin-plumping-gel": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-intense-hydrating-skin-plumping-gel-50ml"
+    }
+   ],
+   "light-hydrator-sun-face-cream-spf-50-matt-look": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-light-hydrator-sun-face-cream-spf50-50ml"
+    }
+   ],
+   "lotion-anti-aging-super-hydrator": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-anti-aging-super-hydrator-lotion-150-ml"
+    }
+   ],
+   "lotion-intense-super-deep-hydrator": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-premium-7xha-super-deep-hydrator-intense-lotion-150-ml"
+    }
+   ],
+   "lotion-no1-super-hydrator": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-super-hydrator-lotion-no-1-150ml"
+    }
+   ],
+   "smoothing-anti-fatigue-eye-cream": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-smoothing-anti-fatigue-eye-cream-15ml"
+    }
+   ],
+   "special-repair-treatment-night-cream": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-special-repair-treatment-night-cream-50ml"
+    }
+   ],
+   "super-moisturizer-sun-lotion-spf-50-fast-absorbing": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-super-moisturizer-sun-lotion-spf50-200ml"
+    }
+   ],
+   "ultra-firming-booster-cream-in-milk": [
+    {
+     "retailer": "Kulud Pharmacy",
+     "url": "https://kuludonline.com/products/hada-labo-tokyo-premium-ultra-firming-booster-7xha-cream-in-milk-50-ml"
+    }
+   ]
+  },
+  "kuwait": {
+   "rohto-aqua": [
+    {
+     "retailer": "Al Hajery Pharmacy",
+     "url": "https://alhajeryplus.com/rohto-aqua-lubricant-eye-drops-13-ml?queryID=2e847efa0552c18a68a4d34a08d62f4c&objectID=7673&indexName=alhajeryplus_store8_en_products"
+    }
+   ],
+   "rohto-cool": [
+    {
+     "retailer": "Al Hajery Pharmacy",
+     "url": "https://alhajeryplus.com/rohto-cool-lubricant-eye-drops-13-ml?queryID=b5323f4a15daeb2ebe5e1e1d6d046ca8&objectID=7674&indexName=alhajeryplus_store8_en_products"
+    }
+   ],
+   "rohto-dry-aid": [
+    {
+     "retailer": "Al Hajery Pharmacy",
+     "url": "https://alhajeryplus.com/rohto-dry-aid-lubricant-eye-drops-10-ml?queryID=b5323f4a15daeb2ebe5e1e1d6d046ca8&objectID=6560&indexName=alhajeryplus_store8_en_products"
+    }
+   ],
+   "deep-relief-anti-inflammatory-gel": [
+    {
+     "retailer": "Al Hajery Pharmacy",
+     "url": "https://alhajeryplus.com/deep-relief-dual-action-gel-100-g?queryID=da3cb751b49d486bfc3ea4363a2b9148&objectID=6552&indexName=alhajeryplus_store8_en_products"
+    }
+   ],
+   "deep-relief-actiflex-patch": [
+    {
+     "retailer": "Al Hajery Pharmacy",
+     "url": "https://alhajeryplus.com/deep-relife-actiflex-4-patches?queryID=da3cb751b49d486bfc3ea4363a2b9148&objectID=10397&indexName=alhajeryplus_store8_en_products"
+    }
+   ]
+  },
+  "mauritius": {
+   "gentle-hydrating-cleanser": [
+    {
+     "retailer": "The ShopWorks",
+     "url": "https://theshopworks.mu/products/hada-labo-gentle-hydrating-cleanser-150ml"
+    }
+   ],
+   "lotion-no1-super-hydrator": [
+    {
+     "retailer": "The ShopWorks",
+     "url": "https://theshopworks.mu/products/hada-labo-super-hydrator-lotion-150ml"
+    }
+   ],
+   "absolute-smoothing-moisturizing-cream-d-n": [
+    {
+     "retailer": "The ShopWorks",
+     "url": "https://theshopworks.mu/products/hada-labo-day-night-smoothing-moisturizing-cream-50ml"
+    }
+   ],
+   "intense-hydrating-skin-plumping-gel": [
+    {
+     "retailer": "The ShopWorks",
+     "url": "https://theshopworks.mu/products/hada-labo-skin-plumping-gel-50ml"
+    }
+   ],
+   "lotion-anti-aging-super-hydrator": [
+    {
+     "retailer": "The ShopWorks",
+     "url": "https://theshopworks.mu/products/hada-labo-super-hydrator-lotion-anti-aging-150ml"
+    }
+   ],
+   "anti-aging-wrinkle-reducer-day-cream": [
+    {
+     "retailer": "The ShopWorks",
+     "url": "https://theshopworks.mu/products/hada-labo-anti-aging-wrinkle-reducer-day-cream-50ml"
+    }
+   ]
+  }
+ }
+}

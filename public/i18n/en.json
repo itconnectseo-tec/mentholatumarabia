@@ -1582,7 +1582,9 @@
         "Amazon seller": "Amazon seller",
         "App & website": "App & website",
         "Parapharmacy": "Parapharmacy",
-        "Online shop": "Online shop"
+        "Online shop": "Online shop",
+        "Clinic": "Clinic",
+        "Department store": "Department store"
       },
       "channel": {
         "online": "Online",

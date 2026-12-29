@@ -1,0 +1,671 @@
+[
+ {
+  "code": "ksa",
+  "name": "Saudi Arabia",
+  "nameAr": "السعودية",
+  "brands": [
+   "heat",
+   "freeze",
+   "rohto",
+   "hada"
+  ],
+  "retailers": [
+   {
+    "name": "Nahdi Online Pharmacy",
+    "type": "Online pharmacy",
+    "channel": "online",
+    "url": "https://www.nahdionline.com/",
+    "logo": "nahdi"
+   },
+   {
+    "name": "Al-Dawaa Pharmacy",
+    "type": "Online pharmacy",
+    "channel": "online",
+    "url": "https://www.al-dawaa.com/",
+    "logo": "aldawaa"
+   },
+   {
+    "name": "Noon Minutes",
+    "type": "Quick delivery app",
+    "channel": "online",
+    "url": "https://www.noon.com/saudi-en/",
+    "logo": "noon"
+   },
+   {
+    "name": "Ghaya Pharmacy",
+    "type": "Online pharmacy",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Lemon Pharmacy",
+    "type": "Online pharmacy",
+    "channel": "online",
+    "url": "https://lemon.sa/"
+   },
+   {
+    "name": "Orange Pharmacy",
+    "type": "Online pharmacy",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "United Pharmacy",
+    "type": "Online pharmacy",
+    "channel": "online",
+    "url": "https://unitedpharmacy.sa/"
+   },
+   {
+    "name": "Whites Pharmacy",
+    "type": "Online pharmacy",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Zahret Elroda Pharmacy",
+    "type": "Online pharmacy",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Noon",
+    "type": "Marketplace",
+    "channel": "online",
+    "url": null,
+    "logo": "noon",
+    "soon": true
+   },
+   {
+    "name": "Amazon",
+    "type": "Marketplace",
+    "channel": "online",
+    "url": null,
+    "soon": true
+   },
+   {
+    "name": "Watsons",
+    "type": "Health & beauty",
+    "channel": "online",
+    "url": null,
+    "soon": true
+   },
+   {
+    "name": "HungerStation",
+    "type": "Delivery app",
+    "channel": "online",
+    "url": null,
+    "soon": true
+   },
+   {
+    "name": "Keeta",
+    "type": "Delivery app",
+    "channel": "online",
+    "url": null,
+    "soon": true
+   },
+   {
+    "name": "Ninja",
+    "type": "Quick delivery app",
+    "channel": "online",
+    "url": null,
+    "soon": true
+   }
+  ]
+ },
+ {
+  "code": "uae",
+  "name": "UAE",
+  "fullName": "United Arab Emirates",
+  "nameAr": "الإمارات",
+  "brands": [
+   "heat",
+   "freeze",
+   "relief",
+   "rohto",
+   "hada"
+  ],
+  "retailers": [
+   {
+    "name": "Nahdi",
+    "type": "Online pharmacy",
+    "channel": "online",
+    "url": null,
+    "logo": "nahdi"
+   },
+   {
+    "name": "Aster Pharmacy",
+    "type": "Pharmacy",
+    "channel": "both",
+    "url": "https://www.myaster.com/"
+   },
+   {
+    "name": "Life Pharmacy",
+    "type": "Pharmacy",
+    "channel": "both",
+    "url": "https://www.lifepharmacy.com/"
+   },
+   {
+    "name": "Bin Sina Pharmacy",
+    "type": "Pharmacy",
+    "channel": "both",
+    "url": "https://www.binsina.ae/"
+   },
+   {
+    "name": "Noon",
+    "type": "Marketplace",
+    "channel": "online",
+    "url": "https://www.noon.com/uae-en/",
+    "logo": "noon"
+   },
+   {
+    "name": "Amazon",
+    "type": "Marketplace",
+    "channel": "online",
+    "url": "https://www.amazon.ae/"
+   },
+   {
+    "name": "X-Beauty",
+    "type": "Beauty retailer",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Medilife Pharmacy",
+    "type": "Online pharmacy",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "MEDX Pharmacy",
+    "type": "Pharmacy",
+    "channel": "both",
+    "url": null
+   },
+   {
+    "name": "800 Pharmacy",
+    "type": "Online pharmacy",
+    "channel": "online",
+    "url": "https://www.800pharmacy.ae/"
+   },
+   {
+    "name": "Nextdoor Pharmacy",
+    "type": "Pharmacy",
+    "channel": "both",
+    "url": null
+   },
+   {
+    "name": "Saha Jamal Pharmacy",
+    "type": "Pharmacy",
+    "channel": "both",
+    "url": null
+   },
+   {
+    "name": "BMG Pharmacy",
+    "type": "Pharmacy",
+    "channel": "both",
+    "url": null
+   },
+   {
+    "name": "Makkah Pharmacy",
+    "type": "Pharmacy",
+    "channel": "both",
+    "url": null
+   },
+   {
+    "name": "Ahalia Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Al Ain Pharmacy",
+    "type": "Pharmacy",
+    "channel": "both",
+    "url": null
+   },
+   {
+    "name": "DOCIB Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Mumzworld",
+    "type": "Marketplace",
+    "channel": "online",
+    "url": "https://www.mumzworld.com/"
+   },
+   {
+    "name": "FirstCry",
+    "type": "Marketplace",
+    "channel": "online",
+    "url": "https://www.firstcry.ae/"
+   },
+   {
+    "name": "Storeus",
+    "type": "Marketplace",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Babystore",
+    "type": "Marketplace",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Careem",
+    "type": "Delivery app",
+    "channel": "online",
+    "url": "https://www.careem.com/"
+   },
+   {
+    "name": "Qtech",
+    "type": "Amazon seller",
+    "channel": "online",
+    "url": null
+   }
+  ]
+ },
+ {
+  "code": "qatar",
+  "name": "Qatar",
+  "nameAr": "قطر",
+  "brands": [
+   "heat",
+   "freeze",
+   "relief",
+   "rohto",
+   "hada"
+  ],
+  "retailers": [
+   {
+    "name": "Al Razi Pharmacy",
+    "type": "Pharmacy",
+    "channel": "both",
+    "url": null
+   },
+   {
+    "name": "Al Razi on Snoonu",
+    "type": "Delivery app",
+    "channel": "online",
+    "url": "https://snoonu.com/"
+   },
+   {
+    "name": "Al Razi on Talabat",
+    "type": "Delivery app",
+    "channel": "online",
+    "url": "https://www.talabat.com/qatar"
+   },
+   {
+    "name": "Kulud Pharmacy",
+    "type": "Pharmacy",
+    "channel": "both",
+    "url": null
+   },
+   {
+    "name": "Carrefour",
+    "type": "Hypermarket",
+    "channel": "both",
+    "url": "https://www.carrefourqatar.com/"
+   },
+   {
+    "name": "Noon",
+    "type": "Marketplace",
+    "channel": "online",
+    "url": null,
+    "logo": "noon"
+   },
+   {
+    "name": "Gulf Technical on Talabat",
+    "type": "Delivery app",
+    "channel": "online",
+    "url": "https://www.talabat.com/qatar"
+   },
+   {
+    "name": "Al Kawather Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Care n Cure Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Family Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "PharmaCare",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Raf Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Relief Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Sunlife Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Truthcare Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Wellcare Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   }
+  ]
+ },
+ {
+  "code": "kuwait",
+  "name": "Kuwait",
+  "nameAr": "الكويت",
+  "brands": [
+   "heat",
+   "freeze",
+   "relief",
+   "rohto"
+  ],
+  "retailers": [
+   {
+    "name": "Lulu Hypermarket",
+    "type": "Hypermarket",
+    "channel": "both",
+    "url": "https://www.luluhypermarket.com/"
+   },
+   {
+    "name": "Avicen Pharmacy",
+    "type": "Online pharmacy",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Al Hajery Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   }
+  ]
+ },
+ {
+  "code": "oman",
+  "name": "Oman",
+  "nameAr": "عُمان",
+  "brands": [
+   "heat",
+   "freeze",
+   "relief",
+   "rohto",
+   "hada"
+  ],
+  "retailers": [
+   {
+    "name": "Muscat Pharmacy on Talabat",
+    "type": "Delivery app",
+    "channel": "online",
+    "url": "https://www.talabat.com/oman"
+   },
+   {
+    "name": "Taiba Pharmacy on Talabat",
+    "type": "Delivery app",
+    "channel": "online",
+    "url": "https://www.talabat.com/oman"
+   }
+  ]
+ },
+ {
+  "code": "bahrain",
+  "name": "Bahrain",
+  "nameAr": "البحرين",
+  "brands": [
+   "heat",
+   "freeze",
+   "rohto"
+  ],
+  "retailers": [
+   {
+    "name": "Boots",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Ruyan Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Jaffar Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Lulu Hypermarket",
+    "type": "Hypermarket",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Hypermax",
+    "type": "Hypermarket",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Ramez",
+    "type": "Hypermarket",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Nesto",
+    "type": "Supermarket",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Al Helli",
+    "type": "Supermarket",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Ansar Gallery",
+    "type": "Supermarket",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Talabat",
+    "type": "Delivery app",
+    "channel": "online",
+    "url": "https://www.talabat.com/bahrain"
+   },
+   {
+    "name": "Ninja",
+    "type": "Quick delivery app",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Noon Minutes",
+    "type": "Quick delivery app",
+    "channel": "online",
+    "url": null,
+    "logo": "noon"
+   }
+  ]
+ },
+ {
+  "code": "jordan",
+  "name": "Jordan",
+  "nameAr": "الأردن",
+  "brands": [
+   "heat",
+   "freeze",
+   "relief",
+   "rohto",
+   "hada"
+  ],
+  "retailers": [
+   {
+    "name": "Global Health Pharmacy",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "hadalabotokyo.jo",
+    "type": "Official online store",
+    "channel": "online",
+    "url": "https://hadalabotokyo.jo/"
+   },
+   {
+    "name": "Dumyah",
+    "type": "Marketplace",
+    "channel": "online",
+    "url": "https://www.dumyah.com/"
+   }
+  ]
+ },
+ {
+  "code": "iraq",
+  "name": "Iraq",
+  "nameAr": "العراق",
+  "brands": [
+   "hada"
+  ],
+  "retailers": [
+   {
+    "name": "Al Shaheera",
+    "type": "Beauty retailer",
+    "channel": "both",
+    "url": null
+   },
+   {
+    "name": "Vanilla Cosmetics",
+    "type": "Beauty retailer",
+    "channel": "both",
+    "url": null
+   },
+   {
+    "name": "Wonder Beauties",
+    "type": "App & website",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Feel22",
+    "type": "Beauty retailer",
+    "channel": "online",
+    "url": "https://www.feel22.com/"
+   },
+   {
+    "name": "Naay Iraq",
+    "type": "Beauty retailer",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Miraaya",
+    "type": "Beauty retailer",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Miswag",
+    "type": "Marketplace",
+    "channel": "online",
+    "url": "https://miswag.com/"
+   }
+  ]
+ },
+ {
+  "code": "morocco",
+  "name": "Morocco",
+  "nameAr": "المغرب",
+  "brands": [
+   "heat",
+   "freeze",
+   "hada"
+  ],
+  "retailers": [
+   {
+    "name": "Beauty Market",
+    "type": "Beauty retailer",
+    "channel": "both",
+    "url": null
+   },
+   {
+    "name": "Univers Paradiscount",
+    "type": "Parapharmacy",
+    "channel": "both",
+    "url": null
+   },
+   {
+    "name": "Pharmacies nationwide",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   },
+   {
+    "name": "Parapharmacies & beauty shops",
+    "type": "Beauty retailer",
+    "channel": "store",
+    "url": null
+   }
+  ]
+ },
+ {
+  "code": "mauritius",
+  "name": "Mauritius",
+  "nameAr": "موريشيوس",
+  "brands": [
+   "hada"
+  ],
+  "retailers": [
+   {
+    "name": "Glowtime",
+    "type": "Beauty retailer",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Livewell",
+    "type": "Online shop",
+    "channel": "online",
+    "url": null
+   },
+   {
+    "name": "Retail & pharmacy network",
+    "type": "Pharmacy",
+    "channel": "store",
+    "url": null
+   }
+  ]
+ }
+]

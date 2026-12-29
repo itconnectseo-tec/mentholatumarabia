@@ -2,15 +2,14 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { useTranslation } from "@/context/LanguageContext";
-import { useCountry } from "@/context/CountryContext";
-import { COUNTRIES_DATA } from "@/utils/countriesData";
+import { useCountry, findCountry } from "@/context/CountryContext";
 import { WTB, WTB_BY_CODE, TOTAL_RETAILERS, MAP_POS, toCtxKey, fromCtxKey, initials } from "./retailers";
 import { Breadcrumb, Flag, fmt } from "../shared";
 import { useBuy, countryName } from "../buy/BuyFlow";
 import { useReveal } from "../motion";
 
 const R = "/redesign";
-const BRAND_LABEL = { heat: "Deep Heat", freeze: "Deep Freeze", relief: "Deep Relief", rohto: "Rohto", hada: "Hada Labo" };
+const BRAND_LABEL = { heat: "Deep Heat", freeze: "Deep Freeze", relief: "Deep Relief", rohto: "Rohto", hada: "Hada Labo Tokyo" };
 
 function Logo({ r }) {
   if (r.logo) {
@@ -27,7 +26,7 @@ function Logo({ r }) {
   );
 }
 
-function RetailerRow({ r }) {
+function RetailerRow({ r, soon = r.soon }) {
   const { t } = useTranslation();
   const [note, setNote] = useState(false);
   const store = r.channel === "store";
@@ -40,7 +39,7 @@ function RetailerRow({ r }) {
           {note ? t("rd.buy.linkSoon") : `${t(`rd.wtb.type.${r.type}`)} · ${t(`rd.wtb.channel.${r.channel}`)}`}
         </p>
       </div>
-      {r.soon ? (
+      {soon ? (
         <span className="shrink-0 rounded-full bg-[#fff1e6] px-2.5 py-1.5 text-[12px] font-medium text-[#c2620a]">{t("rd.wtb.soon")}</span>
       ) : (
         <a
@@ -66,12 +65,22 @@ export function RetailerPanel({ code, className = "", fixedHeight = true }) {
   const { t } = useTranslation();
   const c = WTB_BY_CODE[code];
   const [filter, setFilter] = useState("all");
+  const [brand, setBrand] = useState(null); // null = every brand
+  useEffect(() => { setBrand(null); }, [code]);
+  // retailers for the chosen brand: those selling it, then those listing it soon
+  const pool = useMemo(() => {
+    if (!brand) return c.retailers.map((r) => ({ r, soon: !!r.soon }));
+    return c.retailers
+      .filter((r) => (r.brands || []).includes(brand) || (r.soonBrands || []).includes(brand))
+      .map((r) => ({ r, soon: !(r.brands || []).includes(brand) }))
+      .sort((a, b) => a.soon - b.soon);
+  }, [c, brand]);
   const counts = useMemo(() => ({
-    all: c.retailers.length,
-    online: c.retailers.filter((r) => r.channel !== "store").length,
-    store: c.retailers.filter((r) => r.channel !== "online").length,
-  }), [c]);
-  const list = c.retailers.filter((r) => filter === "all" || (filter === "online" ? r.channel !== "store" : r.channel !== "online"));
+    all: pool.length,
+    online: pool.filter(({ r }) => r.channel !== "store").length,
+    store: pool.filter(({ r }) => r.channel !== "online").length,
+  }), [pool]);
+  const list = pool.filter(({ r }) => filter === "all" || (filter === "online" ? r.channel !== "store" : r.channel !== "online"));
   const summary = c.brands.length === 1
     ? fmt(t("rd.wtb.summaryOne"), { r: c.retailers.length })
     : fmt(t("rd.wtb.summary"), { r: c.retailers.length, b: c.brands.length });
@@ -91,9 +100,22 @@ export function RetailerPanel({ code, className = "", fixedHeight = true }) {
       <div>
         <p className="text-[11px] font-medium uppercase tracking-[0.08em] text-rd-muted">{t("rd.wtb.brandsSold")}</p>
         <div className="mt-2 flex flex-wrap gap-1.5">
-          {c.brands.map((b) => (
-            <span key={b} className="rounded-full border border-[#d6e6f5] bg-rd-sky px-[11px] py-[5px] text-[12px] font-medium text-rd-blue">{BRAND_LABEL[b]}</span>
-          ))}
+          {c.brands.map((b) => {
+            const on = brand === b;
+            return (
+              <button
+                key={b}
+                type="button"
+                aria-pressed={on}
+                onClick={() => { setBrand(on ? null : b); setFilter("all"); }}
+                className={`rounded-full border px-[11px] py-[5px] text-[12px] font-medium transition-colors ${
+                  on ? "border-rd-blue bg-rd-blue text-white" : "border-[#d6e6f5] bg-rd-sky text-rd-blue hover:border-rd-blue/60"
+                }`}
+              >
+                {BRAND_LABEL[b]}
+              </button>
+            );
+          })}
         </div>
       </div>
       <div role="tablist" className="flex gap-1 rounded-[12px] bg-[#f1f4f8] p-1">
@@ -119,7 +141,7 @@ export function RetailerPanel({ code, className = "", fixedHeight = true }) {
         })}
       </div>
       <ul className="-mt-1 min-h-0 flex-1 overflow-y-auto pe-1">
-        {list.map((r, i) => <RetailerRow key={`${code}-${r.name}-${i}`} r={r} />)}
+        {list.map(({ r, soon }, i) => <RetailerRow key={`${code}-${brand}-${r.name}-${i}`} r={r} soon={soon} />)}
         {list.length === 0 && <li className="py-8 text-center text-[14px] text-rd-muted">{t("rd.wtb.emptyFilter")}</li>}
       </ul>
       <p className="text-[12px] text-rd-muted">{t("rd.wtb.note")}</p>
@@ -249,7 +271,7 @@ export default function WhereToBuy() {
 
   const select = (c, scroll = false) => {
     setCode(c);
-    const ctx = COUNTRIES_DATA.find((x) => x.key === toCtxKey(c));
+    const ctx = findCountry(toCtxKey(c));
     if (ctx) changeCountry(ctx);
     if (scroll && panelRef.current) panelRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
   };

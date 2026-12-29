@@ -10,9 +10,8 @@
 import { createContext, useCallback, useContext, useMemo, useState, useEffect } from "react";
 import Link from "next/link";
 import { useTranslation } from "@/context/LanguageContext";
-import { useCountry } from "@/context/CountryContext";
-import { COUNTRIES_DATA } from "@/utils/countriesData";
-import { WTB, WTB_BY_CODE, BRAND_KEY_BY_ID, toCtxKey, fromCtxKey, initials } from "../wtb/retailers";
+import { useCountry, findCountry } from "@/context/CountryContext";
+import { WTB, WTB_BY_CODE, BRAND_KEY_BY_ID, PRODUCT_LINKS, toCtxKey, fromCtxKey, initials } from "../wtb/retailers";
 import { Modal, CloseButton, Flag, fmt } from "../shared";
 
 const R = "/redesign";
@@ -26,24 +25,56 @@ export function countryName(t, code, full = false) {
   return t(`rd.countries.${toCtxKey(code)}`);
 }
 
+const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+const LABEL = { noon: "Noon", carrefouruae: "Carrefour", carrefourqatar: "Carrefour", luluhypermarket: "Lulu Hypermarket", avicenonline: "Avicen Pharmacy", talabat: "Talabat", snoonu: "Snoonu", amazon: "Amazon" };
+
+/** Where this product can be bought in this country, best links first:
+ *  1. the product's own page at a retailer (Confirmed in the availability sheet)
+ *  2. the product's links set in the dashboard (product.countries[].pivot.where_to_buy_link)
+ *  3. the other online retailers of that country that sell this brand (their website)
+ *  Retailers only show for the brands they sell; "coming soon" ones are left out. */
 export function retailersFor(product, code) {
   const c = WTB_BY_CODE[code];
   if (!c) return [];
-  const list = [];
-  const brandKey = BRAND_KEY_BY_ID[product?.brand_id];
-  // 1) link set on the product in the dashboard
+  const brandKey = BRAND_KEY_BY_ID[product?.brand_id ?? product?.brand?.id];
+  const sells = (r) => !r.soon && (!brandKey || (r.brands || []).includes(brandKey));
+  const out = new Map();
+  const add = (r, url, exact = false) => {
+    if (!url && out.has(r.name)) return;
+    const prev = out.get(r.name);
+    if (prev && (prev.exact || !exact)) return;
+    out.set(r.name, { ...r, url: url || r.url, exact });
+  };
+
+  // 1) exact product pages
+  for (const l of PRODUCT_LINKS[code]?.[product?.slug] || []) {
+    const r = c.retailers.find((x) => x.name === l.retailer) || { name: l.retailer, type: "Online shop", channel: "online" };
+    add(r, l.url, true);
+  }
+
+  // 2) dashboard links for this country
   const match = (product?.countries || []).find((pc) => {
     const n = String(pc.name_en || pc.name || "").toLowerCase();
-    return n && (n === c.name.toLowerCase() || n === String(c.fullName || "").toLowerCase() || (code === "ksa" && n.includes("saudi")));
+    return n && (n === c.name.toLowerCase() || n === String(c.fullName || "").toLowerCase() || (code === "ksa" && (n.includes("saudi") || n === "ksa")));
   });
-  if (match?.pivot?.where_to_buy_link) {
-    list.push({ name: product.name, type: "Official online store", channel: "online", url: match.pivot.where_to_buy_link, official: true });
+  const raw = match?.pivot?.where_to_buy_link;
+  const dash = [...new Set((Array.isArray(raw) ? raw : raw ? [raw] : []).filter((u) => /^https?:\/\//.test(u)))];
+  for (const u of dash) {
+    const host = hostOf(u);
+    const label = LABEL[host.split(".").find((p) => LABEL[p])];
+    const path = u.toLowerCase();
+    const sameHost = c.retailers.filter((x) => x.url && hostOf(x.url) === host);
+    const r =
+      sameHost.find((x) => path.includes(x.name.toLowerCase().split(" ")[0])) ||
+      c.retailers.find((x) => label && x.name === label) ||
+      sameHost[0] ||
+      { name: label || host, type: "Online shop", channel: "online" };
+    add({ ...r, soon: false }, u, true);
   }
-  // 2) online retailers of the country (when the brand is sold there)
-  if (!brandKey || c.brands.includes(brandKey)) {
-    c.retailers.filter((r) => r.channel !== "store" && !r.soon).forEach((r) => list.push(r));
-  }
-  return list;
+
+  // 3) the other online retailers selling this brand here
+  c.retailers.filter((r) => r.channel !== "store" && sells(r)).forEach((r) => add(r));
+  return [...out.values()];
 }
 
 function RetailerLogo({ r, size = 52 }) {
@@ -258,7 +289,7 @@ export function BuyProvider({ children }) {
   }, []);
 
   const pick = (code, remember) => {
-    const ctx = COUNTRIES_DATA.find((c) => c.key === toCtxKey(code));
+    const ctx = findCountry(toCtxKey(code));
     if (ctx) changeCountry(ctx);
     try { if (remember) localStorage.setItem(CONFIRM_KEY, "1"); } catch {}
     if (after) { after(code); setAfter(null); }
