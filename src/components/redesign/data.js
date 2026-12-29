@@ -41,7 +41,7 @@ const isEmpty = (v) => v == null || v === "" || (Array.isArray(v) && !v.length) 
 export function withDefaultSections(product, slug, lang) {
   const card = { slug, brand_id: product.brand_id ?? product.brand?.id, thumbnail: product.thumbnail || product.main_image };
   const base = sampleSections(card, lang, { live: true });
-  const out = { ...product };
+  const out = { ...product, slug: product.slug || slug }; // the API leaves slug out; Shop Now links use it
   for (const k of ["features", "benefits", "how_it_works", "suitable_areas"]) if (isEmpty(out[k])) out[k] = base[k];
   if (isEmpty(out.suitable_areas_note)) out.suitable_areas_note = base.suitable_areas_note;
   if (isEmpty(out.faq_image)) out.faq_image = base.faq_image;

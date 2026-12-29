@@ -26,7 +26,7 @@ export function countryName(t, code, full = false) {
 }
 
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
-const LABEL = { noon: "Noon", carrefouruae: "Carrefour", carrefourqatar: "Carrefour", luluhypermarket: "Lulu Hypermarket", avicenonline: "Avicen Pharmacy", talabat: "Talabat", snoonu: "Snoonu", amazon: "Amazon" };
+const LABEL = { noon: "Noon", carrefouruae: "Carrefour", carrefourqatar: "Carrefour", luluhypermarket: "Lulu Hypermarket", avicenonline: "Avicen Pharmacy", talabat: "Talabat", snoonu: "Snoonu", amazon: "Amazon", chemistwarehouse: "Chemist Warehouse", lifepharmacy: "Life Pharmacy", binsina: "Bin Sina Pharmacy", myaster: "Aster Pharmacy", nahdionline: "Nahdi" };
 
 /** Where this product can be bought in this country, best links first:
  *  1. the product's own page at a retailer (Confirmed in the availability sheet)
