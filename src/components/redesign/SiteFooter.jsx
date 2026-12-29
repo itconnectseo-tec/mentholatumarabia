@@ -51,7 +51,7 @@ export default function SiteFooter() {
       items: [
         { k: "hub", href: p("/blogs/") },
         { k: "blog", href: p("/blogs/") },
-        { k: "research", href: p("/blogs/") },
+        { k: "research", href: p("/about/#science") },
         { k: "privacy", href: p("/Privacy/") },
       ],
     },
