@@ -434,7 +434,10 @@ p.ql-align-center img {
   to { transform: scale(1); }
 }
 .rd-kenburns { animation: rd-kenburns 2.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.rd-prose { overflow-wrap: anywhere; }
 .rd-prose p { margin: 0 0 0.75em; }
+.rd-prose table { display: block; max-width: 100%; overflow-x: auto; }
+.rd-prose iframe, .rd-prose video { max-width: 100%; }
 .rd-prose ul { list-style: disc; padding-inline-start: 1.25em; margin: 0 0 0.75em; }
 .rd-prose ol { list-style: decimal; padding-inline-start: 1.25em; margin: 0 0 0.75em; }
 .rd-prose a { color: var(--color-rd-blue); text-decoration: underline; }

@@ -5,7 +5,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useTranslation } from "@/context/LanguageContext";
-import { Breadcrumb } from "../shared";
+import { Breadcrumb, cleanHtml } from "../shared";
 import { Reveal } from "../motion";
 import { RdButton } from "../ui";
 import { Accordion } from "../product/ProductPage";
@@ -324,7 +324,7 @@ export function BlogPost({ blog, more = [] }) {
           <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-[24px]">
             <img src={blog.image || blog.thumbnail} alt="" className="absolute inset-0 size-full object-cover" />
           </div>
-          <div className="rd-prose mt-10 text-[16px] leading-[1.8] text-rd-ink" dangerouslySetInnerHTML={{ __html: blog.content || "" }} />
+          <div className="rd-prose mt-10 text-[16px] leading-[1.8] text-rd-ink" dangerouslySetInnerHTML={{ __html: cleanHtml(blog.content) }} />
           <Link href={`/${lang}/blogs/`} prefetch={false} className="mt-10 inline-flex items-center gap-2 text-[15px] font-medium text-rd-blue hover:underline">
             <img src={`${R}/chev-l.svg`} alt="" className="rd-flip size-4" />
             {t("rd.pages.back")}

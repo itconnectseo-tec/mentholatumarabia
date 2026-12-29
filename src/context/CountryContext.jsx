@@ -28,10 +28,15 @@ export function CountryProvider({ children }) {
     } catch {}
   }, []);
 
-  function changeCountry(country) {
+  // Any country the visitor picks (header, footer, Where to Buy, the country
+  // pop-up) counts as their choice: the first-visit pop-up won't ask again and
+  // "Shop Now" opens that country's retailers directly. The pop-up passes
+  // confirm: false when "Remember my choice" is unticked.
+  function changeCountry(country, { confirm = true } = {}) {
     setSelectedCountry(country);
     try {
       localStorage.setItem(STORAGE_KEY, country.key);
+      if (confirm) localStorage.setItem("rd_country_confirmed", "1");
     } catch {}
   }
 

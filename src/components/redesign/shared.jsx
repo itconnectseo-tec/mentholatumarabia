@@ -164,3 +164,14 @@ export function CloseButton({ onClick, label = "Close", className = "" }) {
     </button>
   );
 }
+
+/** Dashboard rich text, made safe to wrap on small screens. Content pasted
+ *  into the dashboard editor often joins every word with non-breaking spaces
+ *  (&nbsp;), so a whole paragraph becomes one unbreakable line that runs off
+ *  the screen and gets cut on phones. Those become ordinary spaces here, and
+ *  pasted fixed widths / nowrap styles are dropped. */
+export function cleanHtml(html) {
+  return String(html || "")
+    .replace(/&nbsp;|&#160;|&#xa0;|\u00a0/gi, " ")
+    .replace(/(?<![\w-])(white-space|width|min-width)\s*:\s*[^;"]+;?/gi, "");
+}

@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { m, AnimatePresence, useScroll, useTransform, useReducedMotion } from "framer-motion";
 import { useTranslation } from "@/context/LanguageContext";
 import { BRAND_BY_ID } from "../brands";
-import { Breadcrumb, ProductCard, Stars, Modal, CloseButton, fmt } from "../shared";
+import { Breadcrumb, ProductCard, Stars, Modal, CloseButton, fmt, cleanHtml } from "../shared";
 import { RdButton, RoundIconButton } from "../ui";
 import { Reveal, useReveal } from "../motion";
 import { useCart, Qty } from "../cart/Cart";
@@ -129,7 +129,7 @@ export function Accordion({ title, html, size = "lg", icon = "plus", divider = f
       </button>
       <div className="grid transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]" style={{ gridTemplateRows: open ? "1fr" : "0fr" }}>
         <div className="overflow-hidden">
-          <div className="rd-prose pb-5 text-[15px] leading-[1.7] text-rd-muted lg:text-[16px]" dangerouslySetInnerHTML={{ __html: html }} />
+          <div className="rd-prose pb-5 text-[15px] leading-[1.7] text-rd-muted lg:text-[16px]" dangerouslySetInnerHTML={{ __html: cleanHtml(html) }} />
         </div>
       </div>
     </div>

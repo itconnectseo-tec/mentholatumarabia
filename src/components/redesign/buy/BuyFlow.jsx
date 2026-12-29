@@ -7,7 +7,7 @@
  *  1. the product's own link per country from the dashboard (product.countries[].pivot.where_to_buy_link)
  *  2. the online retailers of that country from the Where-to-buy list (wtb/retailers.js)
  */
-import { createContext, useCallback, useContext, useMemo, useState, useEffect } from "react";
+import { createContext, useCallback, useContext, useMemo, useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { useTranslation } from "@/context/LanguageContext";
 import { useCountry, findCountry } from "@/context/CountryContext";
@@ -251,9 +251,13 @@ export function BuyProvider({ children }) {
     try { return !!localStorage.getItem(CONFIRM_KEY); } catch { return false; }
   };
 
+  // A country picked in the header/footer may not be one we sell in (e.g. a
+  // distributor-only country): then ask, instead of showing another country's shops.
+  const sellsHere = useRef(true);
+  sellsHere.current = !!WTB_BY_CODE[fromCtxKey(selectedCountry?.key || "saudi")];
   const openBuy = useCallback((p) => {
     setProduct(p);
-    setStep(confirmed() ? "retailers" : "country");
+    setStep(confirmed() && sellsHere.current ? "retailers" : "country");
   }, []);
 
   const openCountry = useCallback((cb) => {
@@ -290,8 +294,7 @@ export function BuyProvider({ children }) {
 
   const pick = (code, remember) => {
     const ctx = findCountry(toCtxKey(code));
-    if (ctx) changeCountry(ctx);
-    try { if (remember) localStorage.setItem(CONFIRM_KEY, "1"); } catch {}
+    if (ctx) changeCountry(ctx, { confirm: remember });
     if (after) { after(code); setAfter(null); }
     setStep(product ? "retailers" : null);
   };

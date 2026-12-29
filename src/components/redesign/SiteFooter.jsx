@@ -67,7 +67,9 @@ export default function SiteFooter() {
       <div className="rd-container pb-8 pt-14">
         <div className="grid grid-cols-2 gap-y-10 lg:grid-cols-[430px_281px_281px_1fr]">
           <div className="col-span-2 lg:col-span-1">
-            <img src={LOGO} alt="Mentholatum Arabia" className="h-9 w-auto" loading="lazy" />
+            <Link href={p("/")} prefetch={false} aria-label="Mentholatum Arabia" className="inline-block">
+              <img src={LOGO} alt="Mentholatum Arabia" className="h-9 w-auto" loading="lazy" />
+            </Link>
             <div className="mt-6 flex items-center gap-3.5">
               <img src="/redesign/badge-1.webp" alt="Accreditation badge" className="h-11 w-auto" loading="lazy" />
               <img src="/redesign/badge-2.webp" alt="Accreditation badge" className="h-11 w-auto" loading="lazy" />

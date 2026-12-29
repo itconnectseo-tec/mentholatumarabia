@@ -43,7 +43,7 @@ function StoresDialog({ country, onClose }) {
     window.addEventListener("keydown", onKey);
     document.body.style.overflow = "hidden";
     const data = COUNTRIES_DATA.find((c) => c.key === country.key);
-    if (data) changeCountry(data);
+    if (data) changeCountry(data, { confirm: false }); // browsing the map is not a choice
     return () => { window.removeEventListener("keydown", onKey); document.body.style.overflow = ""; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [onClose, country.key]);
