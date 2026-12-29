@@ -216,7 +216,7 @@ function Areas({ items, note }) {
         <h2 className="mt-1 text-[28px] font-medium text-rd-ink lg:text-[48px]">{t("rd.product.areas")}</h2>
         <ul className="mt-8 grid grid-cols-2 gap-3 sm:gap-6 lg:mt-[60px] lg:grid-cols-4">
           {items.map((a, k) => (
-            <Reveal as="li" key={a.id || k} delay={k * 0.07} className="group relative h-[222px] overflow-hidden rounded-[16px] sm:h-[300px]">
+            <Reveal as="li" key={a.id || k} delay={0.2 + k * 0.15} className="group relative h-[222px] overflow-hidden rounded-[16px] sm:h-[300px]">
               {a.image && <img src={a.image} alt={a.title} loading="lazy" className="absolute inset-0 size-full object-cover transition-transform duration-[1.2s] ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-110" />}
               <div className="absolute inset-0 bg-gradient-to-b from-transparent from-[39%] to-black/70 to-[82%]" />
               <p className="absolute bottom-[22px] start-4 text-[17px] font-medium text-white sm:bottom-[26px] sm:start-6 sm:text-[20px]">{a.title}</p>
@@ -224,7 +224,7 @@ function Areas({ items, note }) {
           ))}
         </ul>
         {note && (
-          <Reveal className="mt-8 flex items-start gap-2.5 lg:mt-[60px] lg:justify-center">
+          <Reveal delay={0.85} className="mt-8 flex items-start gap-2.5 lg:mt-[60px] lg:justify-center">
             <span className="mt-1 h-7 w-2 shrink-0 rounded-[2px] bg-rd-red lg:h-9" />
             <p className="text-[17px] text-rd-ink lg:text-[24px]">{note}</p>
           </Reveal>
@@ -262,7 +262,7 @@ function HowItWorks({ steps }) {
         </ul>
         <ol className="mt-[60px] hidden grid-cols-4 gap-6 lg:grid">
           {steps.map((s, k) => (
-            <Reveal as="li" key={s.id || k} delay={k * 0.08} className="flex flex-col gap-6">
+            <Reveal as="li" key={s.id || k} delay={0.2 + k * 0.15} className="flex flex-col gap-6">
               {s.image && (
                 <div className={`relative h-[270px] overflow-hidden rounded-[16px] ${s.fit === "contain" ? "bg-[#fafafa]" : ""}`}>
                   <img src={s.image} alt={s.title || ""} loading="lazy" className={`absolute inset-0 size-full ${s.fit === "contain" ? "object-contain p-8" : "object-cover"}`} />
@@ -440,7 +440,6 @@ export default function ProductPage({ data }) {
   const features = product.features || [];
   const steps = [...(product.how_it_works || [])].sort((a, b) => (a.step || 0) - (b.step || 0));
   const reviews = product.reviews || [];
-  const hasVideos = (product.videos || []).length > 0;
   const details = product.details || `<p>${t("rd.product.detailsSoon")}</p>`;
   const returns = product.returns_and_exchanges || `<p>${t("rd.product.returnsDefault")}</p>`;
   const desc = product.short_description || plain(product.description) || (brand ? t(`rd.brands.${brand.key}.long`) : "");
@@ -456,7 +455,7 @@ export default function ProductPage({ data }) {
         <div className="mt-6 grid grid-cols-1 gap-8 lg:mt-[45px] lg:grid-cols-[597px_minmax(0,1fr)] lg:gap-[60px] [&>*]:min-w-0">
           <div className="flex flex-col gap-4 lg:gap-8">
             <Gallery images={images} name={product.name} />
-            <div className={`hidden flex-col gap-4 ${hasVideos ? "lg:flex" : ""}`}>
+            <div className="hidden flex-col gap-4 lg:flex">
               <Accordion title={t("rd.product.details")} html={details} />
               <Accordion title={t("rd.product.returns")} html={returns} />
             </div>
@@ -471,7 +470,7 @@ export default function ProductPage({ data }) {
               {features.length > 0 && (
                 <ul className="grid grid-cols-3 gap-2 sm:gap-3">
                   {features.map((f, k) => (
-                    <Reveal as="li" key={f.id || k} delay={k * 0.05} y={14} className="flex flex-col items-center justify-center gap-3 rounded-[16px] bg-rd-soft px-2 py-3 text-center">
+                    <Reveal as="li" key={f.id || k} delay={0.2 + k * 0.15} y={14} className="flex flex-col items-center justify-center gap-3 rounded-[16px] bg-rd-soft px-2 py-3 text-center">
                       <span className="flex size-[38px] items-center justify-center rounded-full border-[0.3px] border-rd-ink">
                         <Icon icon={f.icon} className="size-6" />
                       </span>
@@ -498,7 +497,7 @@ export default function ProductPage({ data }) {
               </div>
             </div>
             <Videos videos={product.videos || []} fallback={images[0]} />
-            <div className={`flex flex-col ${hasVideos ? "lg:hidden" : "lg:gap-4"}`}>
+            <div className="flex flex-col lg:hidden">
               <Accordion title={t("rd.product.details")} html={details} />
               <Accordion title={t("rd.product.returns")} html={returns} />
             </div>

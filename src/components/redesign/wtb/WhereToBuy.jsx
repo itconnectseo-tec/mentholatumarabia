@@ -255,7 +255,7 @@ export default function WhereToBuy() {
   };
 
   return (
-    <div className="pb-16 pt-6 lg:pb-20 lg:pt-7">
+    <div data-rv-root className="pb-16 pt-6 lg:pb-20 lg:pt-7">
       <div className="rd-container">
         <Breadcrumb items={[{ label: t("rd.crumbs.home"), href: `/${lang}/` }, { label: t("rd.crumbs.locations") }]} />
         <div className="mt-6 flex flex-col gap-6 lg:mt-[38px] lg:flex-row lg:items-end lg:justify-between">

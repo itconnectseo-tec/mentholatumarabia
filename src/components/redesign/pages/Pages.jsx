@@ -25,8 +25,8 @@ function PageHero({ crumbs, kicker, title, lead, image, children }) {
       <section className="mt-6 grid overflow-hidden rounded-[24px] bg-rd-sky p-4 sm:p-6 lg:mt-[51px] lg:grid-cols-[1fr_560px] lg:items-center lg:gap-6 lg:rounded-[32px] lg:p-6">
         <div className="order-2 px-2 pb-4 pt-6 lg:order-1 lg:px-6 lg:py-10">
           <Reveal as="div"><Kicker>{kicker}</Kicker></Reveal>
-          <Reveal as="h1" delay={0.06} className="mt-2 text-[30px] font-medium leading-[1.15] text-rd-navy lg:mt-5 lg:text-[50px]">{title}</Reveal>
-          {lead && <Reveal as="p" delay={0.12} className="mt-4 max-w-[560px] text-[16px] leading-[1.65] text-rd-muted lg:mt-6 lg:text-[17px]">{lead}</Reveal>}
+          <Reveal as="h1" delay={0.12} className="mt-2 text-[30px] font-medium leading-[1.15] text-rd-navy lg:mt-5 lg:text-[50px]">{title}</Reveal>
+          {lead && <Reveal as="p" delay={0.24} className="mt-4 max-w-[560px] text-[16px] leading-[1.65] text-rd-muted lg:mt-6 lg:text-[17px]">{lead}</Reveal>}
           {children}
         </div>
         <div className="relative order-1 aspect-[560/360] overflow-hidden rounded-[18px] lg:order-2 lg:rounded-[24px]">
@@ -53,12 +53,12 @@ export function AboutPage() {
           lead={t("about.whoWeAre.paragraph3")}
           image={`${R}/photo-8.webp`}
         >
-          <Reveal delay={0.18} className="mt-7"><RdButton href={`/${lang}/shop/`}>{t("rd.pages.aboutCta")}</RdButton></Reveal>
+          <Reveal delay={0.36} className="mt-7"><RdButton href={`/${lang}/shop/`}>{t("rd.pages.aboutCta")}</RdButton></Reveal>
         </PageHero>
 
         <ul className="mt-10 grid grid-cols-3 gap-3 lg:mt-14 lg:gap-6">
           {stats.map(([n, l], i) => (
-            <Reveal as="li" key={l} delay={i * 0.06} className="rounded-[20px] border border-rd-line bg-white px-3 py-5 text-center lg:py-8">
+            <Reveal as="li" key={l} delay={0.2 + i * 0.15} className="rounded-[20px] border border-rd-line bg-white px-3 py-5 text-center lg:py-8">
               <p dir="ltr" className="text-[28px] font-medium text-rd-blue lg:text-[48px]">{n}</p>
               <p className="mt-1 text-[12px] leading-[1.4] text-rd-muted lg:text-[15px]">{l}</p>
             </Reveal>
@@ -84,7 +84,7 @@ export function AboutPage() {
               ["1889", "Mentholatum", t("about.ourHistory.mentholatumHistory"), `${R}/photo-3.webp`],
               ["1899", "Rohto", t("about.ourHistory.rohtoHistory"), `${R}/photo-6.webp`],
             ].map(([year, name, text, img], i) => (
-              <Reveal as="article" key={year} delay={i * 0.08} className="overflow-hidden rounded-[24px] bg-rd-soft">
+              <Reveal as="article" key={year} delay={0.2 + i * 0.15} className="overflow-hidden rounded-[24px] bg-rd-soft">
                 <div className="relative aspect-[16/8] overflow-hidden">
                   <img src={img} alt="" loading="lazy" className="absolute inset-0 size-full object-cover" />
                   <span className="absolute start-5 top-5 rounded-full bg-white px-4 py-1.5 text-[14px] font-semibold text-rd-navy">{year}</span>
@@ -114,7 +114,7 @@ export function AboutPage() {
           <h2 className="mt-2 text-[26px] text-rd-navy lg:text-[40px]">{t("about.ourPhilosophy.sectionTitle")}</h2>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:mt-10 lg:grid-cols-4 lg:gap-6">
             {VALUE_KEYS.map((k, i) => (
-              <Reveal as="li" key={k} delay={(i % 4) * 0.06} className="rounded-[20px] border border-rd-line bg-white p-6">
+              <Reveal as="li" key={k} delay={0.2 + (i % 4) * 0.15} className="rounded-[20px] border border-rd-line bg-white p-6">
                 <span className="inline-flex size-10 items-center justify-center rounded-full bg-rd-sky text-[14px] font-semibold text-rd-blue">{String(i + 1).padStart(2, "0")}</span>
                 <h3 className="mt-5 text-[17px] font-medium text-rd-navy">{t(`about.ourPhilosophy.events.${k}.title`)}</h3>
                 <p className="mt-2 text-[14px] leading-[1.65] text-rd-muted">{t(`about.ourPhilosophy.events.${k}.description`)}</p>
@@ -226,7 +226,7 @@ export function ContactPage() {
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
             {Object.entries(countries).map(([k, c], i) =>
               (c.distributors || []).map((d, j) => (
-                <Reveal as="li" key={`${k}-${j}`} delay={(i % 3) * 0.05} className="flex flex-col rounded-[20px] border border-rd-line bg-white p-6">
+                <Reveal as="li" key={`${k}-${j}`} delay={0.2 + (i % 3) * 0.15} className="flex flex-col rounded-[20px] border border-rd-line bg-white p-6">
                   <p className="text-[13px] font-medium text-rd-blue">{c.name}</p>
                   <h3 className="mt-1 text-[17px] font-medium text-rd-navy">{d.company}</h3>
                   {d.address && <p className="mt-2 text-[14px] leading-[1.6] text-rd-muted">{d.address}</p>}
@@ -302,7 +302,7 @@ export function BlogList({ blogs = [] }) {
         {first && <Reveal className="mt-10 lg:mt-14"><BlogCard b={first} lang={lang} t={t} big /></Reveal>}
         <ul className="mt-6 grid gap-6 sm:grid-cols-2 lg:mt-8 lg:grid-cols-3">
           {rest.map((b, i) => (
-            <Reveal as="li" key={b.slug} delay={(i % 3) * 0.06}><BlogCard b={b} lang={lang} t={t} /></Reveal>
+            <Reveal as="li" key={b.slug} delay={0.2 + (i % 3) * 0.15}><BlogCard b={b} lang={lang} t={t} /></Reveal>
           ))}
         </ul>
       </div>
@@ -431,7 +431,7 @@ export function SustainPage() {
             <h2 className="mt-2 text-[26px] text-rd-navy lg:text-[40px]">{t("rd.pages.envSocialTitle")}</h2>
             <ul className="mt-6 flex flex-col gap-4">
               {social.map((p, i) => (
-                <Reveal as="li" key={i} delay={i * 0.06} className="flex gap-4 rounded-[20px] border border-rd-line bg-white p-5 lg:p-6">
+                <Reveal as="li" key={i} delay={0.2 + i * 0.15} className="flex gap-4 rounded-[20px] border border-rd-line bg-white p-5 lg:p-6">
                   <span className="mt-0.5 inline-flex size-8 shrink-0 items-center justify-center rounded-full bg-rd-sky text-[13px] font-semibold text-rd-blue">{i + 1}</span>
                   <p className="text-[15px] leading-[1.7] text-rd-muted">{p}</p>
                 </Reveal>

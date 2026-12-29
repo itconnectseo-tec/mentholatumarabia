@@ -23,13 +23,13 @@ function Hero({ brandKey, total, category }) {
         <Reveal as="p" className="text-[13px] font-medium text-rd-blue">
           {category ? t("rd.collection.byNeed") : b ? t(`rd.collection.kicker.${brandKey}`) : t("rd.collection.eyebrow")}
         </Reveal>
-        <Reveal as="h1" delay={0.06} className="mt-2 text-[30px] font-medium leading-[1.15] text-rd-navy lg:mt-5 lg:text-[52px]">
+        <Reveal as="h1" delay={0.12} className="mt-2 text-[30px] font-medium leading-[1.15] text-rd-navy lg:mt-5 lg:text-[52px]">
           {title}
         </Reveal>
-        <Reveal as="p" delay={0.12} className="mt-4 max-w-[560px] text-[16px] leading-[1.6] text-rd-muted lg:mt-6 lg:text-[17px]">
+        <Reveal as="p" delay={0.24} className="mt-4 max-w-[560px] text-[16px] leading-[1.6] text-rd-muted lg:mt-6 lg:text-[17px]">
           {category ? category.desc : b ? t(`rd.brands.${brandKey}.long`) : t("rd.collection.text")}
         </Reveal>
-        <Reveal delay={0.18} className="mt-4">
+        <Reveal delay={0.36} className="mt-4">
           <span className="inline-flex rounded-full bg-white px-3.5 py-1.5 text-[14px] font-medium text-rd-blue">{countLabel(t, total)}</span>
         </Reveal>
       </div>
@@ -78,7 +78,7 @@ function Grid({ products }) {
   return (
     <ul className="grid grid-cols-2 gap-x-3 gap-y-7 lg:grid-cols-4 lg:gap-x-6 lg:gap-y-10">
       {products.map((p, i) => (
-        <Reveal as="li" key={p.id || p.slug} delay={(i % 4) * 0.06}>
+        <Reveal as="li" key={p.id || p.slug} delay={0.2 + (i % 4) * 0.15}>
           <ProductCard p={p} />
         </Reveal>
       ))}

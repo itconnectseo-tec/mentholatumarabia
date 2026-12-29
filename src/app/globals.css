@@ -446,3 +446,17 @@ p.ql-align-center img {
 @media (prefers-reduced-motion: reduce) {
   .rd-pop, .rd-kenburns { animation: none; }
 }
+
+/* Site-wide step-by-step entrance (see components/redesign/AutoReveal.jsx).
+   An animation with "backwards" fill, not a transition, so each element keeps
+   its own hover transitions and transforms once it has come in. */
+[data-rv]:not([data-rv-in]) { opacity: 0; }
+[data-rv][data-rv-in] {
+  animation: rv-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  animation-delay: calc(var(--rv-i, 0) * 0.15s);
+}
+@keyframes rv-up { from { opacity: 0; transform: translateY(32px); } }
+@media (prefers-reduced-motion: reduce) {
+  [data-rv]:not([data-rv-in]) { opacity: 1; }
+  [data-rv][data-rv-in] { animation: none; }
+}

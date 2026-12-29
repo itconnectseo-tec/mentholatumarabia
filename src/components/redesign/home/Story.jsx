@@ -78,7 +78,7 @@ export function DiscoverBrands() {
     );
   }
   return (
-    <section ref={runway} className="relative bg-white" style={{ height: `calc(100vh + ${(n - 1) * 55}vh)` }}>
+    <section ref={runway} data-rv-skip className="relative bg-white" style={{ height: `calc(100vh + ${(n - 1) * 55}vh)` }}>
       <div className="sticky top-16 flex h-[calc(100vh-64px)] flex-col justify-center overflow-hidden lg:top-[72px] lg:h-[calc(100vh-72px)]">
         <div className="rd-container w-full">
           <SectionHead eyebrow={t("rd.discover.eyebrow")} title={t("rd.discover.title")} />

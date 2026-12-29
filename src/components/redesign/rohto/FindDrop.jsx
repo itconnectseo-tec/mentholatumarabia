@@ -132,7 +132,7 @@ export default function FindDrop() {
           <p className="mt-2 hidden text-[16px] text-rd-muted lg:block">{c.howLead}</p>
           <ol className="mt-5 grid gap-4 lg:mt-9 lg:grid-cols-3 lg:gap-6">
             {c.steps.map((s, i) => (
-              <Reveal as="li" key={i} delay={i * 0.08} className="flex gap-4 rounded-[16px] border border-rd-line bg-white p-4 lg:block lg:rounded-[20px] lg:p-8">
+              <Reveal as="li" key={i} delay={0.2 + i * 0.15} className="flex gap-4 rounded-[16px] border border-rd-line bg-white p-4 lg:block lg:rounded-[20px] lg:p-8">
                 <div className="flex items-start justify-between lg:mb-10">
                   <span className="hidden rounded-full bg-[#eaf3fc] px-2.5 py-1 text-[12px] font-semibold text-rd-blue lg:inline">{String(i + 1).padStart(2, "0")}</span>
                   <span className="inline-flex size-11 items-center justify-center rounded-[12px] bg-rd-navy text-white lg:size-[54px]">
@@ -154,7 +154,7 @@ export default function FindDrop() {
           <p className="mt-2 hidden max-w-[430px] text-[16px] text-rd-muted lg:block">{c.guideLead}</p>
           <div className="mt-5 grid gap-4 lg:mt-9 lg:grid-cols-3 lg:gap-6">
             {["dry", "mild", "fine"].map((k, i) => (
-              <Reveal key={k} delay={i * 0.08} className="h-full"><GuideCard k={k} g={c.guides[k]} c={c} lang={lang} /></Reveal>
+              <Reveal key={k} delay={0.2 + i * 0.15} className="h-full"><GuideCard k={k} g={c.guides[k]} c={c} lang={lang} /></Reveal>
             ))}
           </div>
         </section>

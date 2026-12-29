@@ -1,5 +1,6 @@
 import SiteHeader from "@/components/redesign/SiteHeader";
 import SiteFooter from "@/components/redesign/SiteFooter";
+import AutoReveal from "@/components/redesign/AutoReveal";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { CountryProvider } from "@/context/CountryContext";
 import { BuyProvider } from "@/components/redesign/buy/BuyFlow";
@@ -21,6 +22,7 @@ export default async function LangLayout({ children, params }) {
             {children}
           </main>
           <SiteFooter />
+          <AutoReveal />
           </CartProvider>
         </BuyProvider>
       </CountryProvider>
