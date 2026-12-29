@@ -7,7 +7,7 @@
  *  1. the product's own link per country from the dashboard (product.countries[].pivot.where_to_buy_link)
  *  2. the online retailers of that country from the Where-to-buy list (wtb/retailers.js)
  */
-import { createContext, useCallback, useContext, useMemo, useState } from "react";
+import { createContext, useCallback, useContext, useMemo, useState, useEffect } from "react";
 import Link from "next/link";
 import { useTranslation } from "@/context/LanguageContext";
 import { useCountry } from "@/context/CountryContext";
@@ -232,6 +232,30 @@ export function BuyProvider({ children }) {
   }, []);
 
   const close = useCallback(() => { setStep(null); }, []);
+
+  // First visit: 10 seconds in, ask which country the visitor shops from, so
+  // every "Shop Now" afterwards goes straight to that country's retailers.
+  // Asked once: after a choice it never shows again (the header still changes
+  // it), and closing it without choosing stops it for the rest of the visit.
+  useEffect(() => {
+    const ASKED = "rd_country_asked";
+    try { if (confirmed() || sessionStorage.getItem(ASKED)) return; } catch { return; }
+    let timer;
+    const ask = () => {
+      // wait if something else is open (cart, blink test, another modal)
+      if (document.body.style.overflow === "hidden" || document.querySelector('[role="dialog"]')) {
+        timer = setTimeout(ask, 4000);
+        return;
+      }
+      if (confirmed()) return;
+      try { sessionStorage.setItem(ASKED, "1"); } catch {}
+      setProduct(null);
+      setAfter(null);
+      setStep((s) => s || "country");
+    };
+    timer = setTimeout(ask, 10000);
+    return () => clearTimeout(timer);
+  }, []);
 
   const pick = (code, remember) => {
     const ctx = COUNTRIES_DATA.find((c) => c.key === toCtxKey(code));
